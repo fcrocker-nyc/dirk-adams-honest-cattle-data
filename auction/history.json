@@ -23526,20 +23526,21 @@
       },
       "bulls": {
         "slaughter": {
-          "head": 157,
-          "wtd_avg_price": 170.16,
+          "head": 156,
+          "wtd_avg_price": 169.84,
           "price_low": 135.0,
-          "price_high": 220.0,
+          "price_high": 188.0,
           "thin": false
         },
         "feeder": {
-          "head": 135,
-          "wtd_avg_price": 395.0,
-          "price_low": 260.0,
+          "head": 136,
+          "wtd_avg_price": 393.71,
+          "price_low": 220.0,
           "price_high": 546.0,
           "thin": false
         }
-      }
+      },
+      "bulls_rule": "section:SLAUGHTER CATTLE (corrected 2026-11-30)"
     },
     "parsed_at": "2026-11-23T23:17:16.934963Z",
     "entry_count": 146

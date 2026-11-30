@@ -391,8 +391,31 @@ def parse_report(text: str, key: str) -> dict | None:
     return report
 
 
+# USDA AMS reports group class tables under these top-level headers. Which one a
+# BULLS table sits under is the ONLY reliable way to tell a slaughter bull from a
+# feeding/breeding bull: the grade label is not sufficient, because feeder bull
+# tables print as "Medium and Large 1", "Large 1", "Large 1-2" and "Medium 1" in
+# different weeks and at different barns.
+_TOP_SECTIONS = re.compile(
+    r"^[ \t]*(FEEDER CATTLE|SLAUGHTER CATTLE|REPLACEMENT CATTLE)[ \t]*$",
+    re.MULTILINE,
+)
+
+
+def _section_at(marks: list[tuple[int, str]], pos: int):
+    """The top-level section header in effect at `pos`, or None."""
+    name = None
+    for at, nm in marks:
+        if at < pos:
+            name = nm
+        else:
+            break
+    return name
+
+
 def _parse_price_tables(text: str) -> list[dict]:
     entries: list[dict] = []
+    section_marks = [(m.start(), m.group(1)) for m in _TOP_SECTIONS.finditer(text)]
 
     # Find category sections
     # Pattern: "ANIMAL_TYPE - Grade (Per Cwt / Actual Wt)"
@@ -409,6 +432,7 @@ def _parse_price_tables(text: str) -> list[dict]:
         grade = section_match.group(2).strip()
         pricing = section_match.group(3).strip()
         start = section_match.end()
+        usda_section = _section_at(section_marks, section_match.start())
 
         # Find the end of this section (next category header or end of text).
         # NOTE: we deliberately do NOT bound on "Source:" — video reports print
@@ -446,6 +470,7 @@ def _parse_price_tables(text: str) -> list[dict]:
             entry = {
                 "type": animal_type,
                 "grade": grade,
+                "section": usda_section,
                 "pricing": pricing.lower(),
                 "head": int(m.group(2)),
                 "wt_low": int(wt_parts[0]),
@@ -531,10 +556,19 @@ def _build_summary(entries: list[dict]) -> dict:
             if cls:
                 cows_by_class.setdefault(cls, []).append(e)
         elif pricing == "cwt" and typ == "BULLS":
-            # "Medium and Large" bulls are young feeding/breeding bulls (priced
-            # like feeders); yield-grade bulls (1-2, 2-3, ...) are slaughter
-            # bulls. Table 6 tracks the slaughter range only.
-            kind = "feeder" if "Medium and Large" in grade else "slaughter"
+            # A bull is a SLAUGHTER bull only if its table sits under the report's
+            # "SLAUGHTER CATTLE" header. The grade label cannot carry this: feeder
+            # bull tables have printed as "Medium and Large 1", "Medium and Large
+            # 1-2", "Large 1", "Large 1-2" and "Medium 1" in different weeks and at
+            # different barns, and every grade-based test has leaked high-priced
+            # feeding bulls into Table 6's slaughter range. Where the section
+            # header is absent (an older cached report), fall back to the old
+            # grade heuristic rather than silently emptying the table.
+            sec = e.get("section")
+            if sec:
+                kind = "slaughter" if sec == "SLAUGHTER CATTLE" else "feeder"
+            else:
+                kind = "feeder" if "Medium and Large" in grade else "slaughter"
             bulls_by_kind[kind].append(e)
         elif pricing == "head" and typ in ("BRED COWS", "BRED HEIFERS"):
             bred_rows["cow" if typ == "BRED COWS" else "heifer"].append(e)
