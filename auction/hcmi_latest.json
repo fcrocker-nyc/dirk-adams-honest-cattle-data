@@ -1,10 +1,10 @@
 {
   "week_ending": "11/28/2026",
-  "hcmi": 127.2,
-  "wow_pts": -0.5,
-  "pct_vs_2024": 27.2,
+  "hcmi": 127.3,
+  "wow_pts": -0.4,
+  "pct_vs_2024": 27.3,
   "base_year": 2024,
-  "provisional": true,
+  "provisional": false,
   "components": {
     "feeder_gf": {
       "now": 331.2,
@@ -23,26 +23,24 @@
       "settle_date": "2026-11-27"
     },
     "mt_steer": {
-      "now": 394.46,
+      "now": 401.01,
       "base": 296.03,
-      "index": 133.2,
+      "index": 135.5,
       "weight": 0.211,
-      "source": "carry"
+      "source": "550-700"
     },
     "boning": {
-      "now": 127.57,
+      "now": 123.47,
       "base": 125.09,
-      "index": 102.0,
-      "weight": 0.105,
-      "source": "carry"
+      "index": 98.7,
+      "weight": 0.105
     }
   },
-  "computed_at": "2026-11-29",
+  "computed_at": "2026-11-30",
   "source": "Honest Cattle Market Index v2.2 \u2014 named CME GF/LE contract settlements (nearest listed month after the priced week, settled inside that week) + USDA AMS_1778 head-weighted; base 2024 = 100; provisional prints carry Montana legs at last USDA print; forward curve from transacted prices only",
   "basis_note": "Spot futures legs price off the named contract in components.feeder_gf.contract / components.live_le.contract, settled on the stated date. Prints before the week ending 2026-10-24 were built on a rolled continuous front-month series and are on a slightly different basis; the 2024 base is unchanged.",
-  "note": "Provisional: AMS_1778 for this week not yet published; Montana steer and boning-cow legs carried at last USDA print. Reconciles when USDA posts.",
   "forward": {
-    "computed_at": "2026-11-29",
+    "computed_at": "2026-11-30",
     "convention": "Transacted prices only: deferred CME GF/LE settles; MT steer leg from forward-delivery video-auction sales (600-649 lb M&L1 steers, delivery-start-month buckets) within 60 days, else carried; boning leg carried (no forward cull market). No Honest Cattle estimates in any leg.",
     "steer_leg_sources": {
       "video MT 600-649": "Preferred. Built lot by lot from the auction houses' own results (Northern Livestock, Superior, Western Video Market) and filtered to lots with a published Montana shipping or delivery point. Genuinely Montana-only.",
@@ -52,15 +50,15 @@
     "months": [
       {
         "month": "2026-12",
-        "hcmi_fwd": 126.8,
+        "hcmi_fwd": 125.8,
         "legs": {
           "feeder_gf": {
             "contract": "GFF27",
-            "settle": 331.2
+            "settle": 327.85
           },
           "live_le": {
             "contract": "LEZ26",
-            "settle": 224.35
+            "settle": 224.02
           },
           "mt_steer": {
             "source": "video 600-649",
@@ -74,117 +72,117 @@
           },
           "boning": {
             "source": "carry",
-            "price": 127.57
+            "price": 123.47
           }
         }
       },
       {
         "month": "2027-01",
-        "hcmi_fwd": 127.7,
+        "hcmi_fwd": 127.2,
         "legs": {
           "feeder_gf": {
             "contract": "GFF27",
-            "settle": 331.2
+            "settle": 327.85
           },
           "live_le": {
             "contract": "LEG27",
-            "settle": 228.12
+            "settle": 227.62
           },
           "mt_steer": {
             "source": "carry",
-            "price": 394.46
+            "price": 401.01
           },
           "boning": {
             "source": "carry",
-            "price": 127.57
+            "price": 123.47
           }
         }
       },
       {
         "month": "2027-02",
-        "hcmi_fwd": 127.0,
+        "hcmi_fwd": 126.7,
         "legs": {
           "feeder_gf": {
             "contract": "GFH27",
-            "settle": 327.23
+            "settle": 324.88
           },
           "live_le": {
             "contract": "LEG27",
-            "settle": 228.12
+            "settle": 227.62
           },
           "mt_steer": {
             "source": "carry",
-            "price": 394.46
+            "price": 401.01
           },
           "boning": {
             "source": "carry",
-            "price": 127.57
+            "price": 123.47
           }
         }
       },
       {
         "month": "2027-03",
-        "hcmi_fwd": 127.4,
+        "hcmi_fwd": 127.0,
         "legs": {
           "feeder_gf": {
             "contract": "GFH27",
-            "settle": 327.23
+            "settle": 324.88
           },
           "live_le": {
             "contract": "LEJ27",
-            "settle": 230.68
+            "settle": 230.15
           },
           "mt_steer": {
             "source": "carry",
-            "price": 394.46
+            "price": 401.01
           },
           "boning": {
             "source": "carry",
-            "price": 127.57
+            "price": 123.47
           }
         }
       },
       {
         "month": "2027-04",
-        "hcmi_fwd": 127.2,
+        "hcmi_fwd": 126.9,
         "legs": {
           "feeder_gf": {
             "contract": "GFJ27",
-            "settle": 326.12
+            "settle": 324.08
           },
           "live_le": {
             "contract": "LEJ27",
-            "settle": 230.68
+            "settle": 230.15
           },
           "mt_steer": {
             "source": "carry",
-            "price": 394.46
+            "price": 401.01
           },
           "boning": {
             "source": "carry",
-            "price": 127.57
+            "price": 123.47
           }
         }
       },
       {
         "month": "2027-05",
-        "hcmi_fwd": 126.2,
+        "hcmi_fwd": 125.9,
         "legs": {
           "feeder_gf": {
             "contract": "GFK27",
-            "settle": 324.4
+            "settle": 322.1
           },
           "live_le": {
             "contract": "LEM27",
-            "settle": 225.8
+            "settle": 225.25
           },
           "mt_steer": {
             "source": "carry",
-            "price": 394.46
+            "price": 401.01
           },
           "boning": {
             "source": "carry",
-            "price": 127.57
+            "price": 123.47
           }
         }
       }
