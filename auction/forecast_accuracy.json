@@ -1,63 +1,63 @@
 {
-  "generated_at": "2026-11-29T19:52:09.876316+00:00",
+  "generated_at": "2026-12-01T00:53:56.505418+00:00",
   "realized_source": "mt_weekly",
   "forecast_field": "steer mid, $/cwt",
   "min_n_for_significance": 8,
   "overall": {
-    "n": 27,
-    "bias_cwt": -45.66,
-    "mpe_pct": -11.43,
-    "mad_cwt": 48.87,
-    "mape_pct": 12.05,
-    "mse": 2786.87,
-    "rmse_cwt": 52.79,
+    "n": 29,
+    "bias_cwt": -46.61,
+    "mpe_pct": -11.7,
+    "mad_cwt": 49.6,
+    "mape_pct": 12.27,
+    "mse": 2851.82,
+    "rmse_cwt": 53.4,
     "sufficient": true,
     "calibration": {
-      "n": 27,
-      "slope": 1.56,
-      "intercept_cwt": -305.64,
-      "r_squared": 0.553,
+      "n": 29,
+      "slope": 1.596,
+      "intercept_cwt": -322.91,
+      "r_squared": 0.571,
       "sufficient": true
     }
   },
   "by_band": {
     "550_599": {
-      "n": 14,
-      "bias_cwt": -44.04,
-      "mpe_pct": -10.8,
-      "mad_cwt": 49.53,
-      "mape_pct": 11.85,
-      "mse": 2899.22,
-      "rmse_cwt": 53.84,
+      "n": 15,
+      "bias_cwt": -44.14,
+      "mpe_pct": -10.79,
+      "mad_cwt": 49.26,
+      "mape_pct": 11.77,
+      "mse": 2843.71,
+      "rmse_cwt": 53.33,
       "sufficient": true,
       "calibration": {
-        "n": 14,
-        "slope": 2.219,
-        "intercept_cwt": -624.4,
-        "r_squared": 0.411,
+        "n": 15,
+        "slope": 2.179,
+        "intercept_cwt": -605.01,
+        "r_squared": 0.41,
         "sufficient": true
       }
     },
     "600_649": {
-      "n": 13,
-      "bias_cwt": -47.39,
-      "mpe_pct": -12.11,
-      "mad_cwt": 48.15,
-      "mape_pct": 12.27,
-      "mse": 2665.89,
-      "rmse_cwt": 51.63,
+      "n": 14,
+      "bias_cwt": -49.25,
+      "mpe_pct": -12.66,
+      "mad_cwt": 49.96,
+      "mape_pct": 12.8,
+      "mse": 2860.51,
+      "rmse_cwt": 53.48,
       "sufficient": true,
       "calibration": {
-        "n": 13,
-        "slope": 1.8,
-        "intercept_cwt": -408.75,
-        "r_squared": 0.704,
+        "n": 14,
+        "slope": 1.847,
+        "intercept_cwt": -431.32,
+        "r_squared": 0.697,
         "sufficient": true
       }
     }
   },
-  "n_forecasts_available": 26,
-  "n_realized_obs": 179,
+  "n_forecasts_available": 29,
+  "n_realized_obs": 181,
   "pairs": [
     {
       "date": "2026-05-04",
@@ -270,7 +270,7 @@
       "date": "2026-11-16",
       "band": "550_599",
       "quarter": "Q4 2026",
-      "forecast_as_of": "2026-11-09",
+      "forecast_as_of": "2026-11-16",
       "forecast": 468.0,
       "actual": 427.14,
       "error_cwt": -40.86
@@ -279,7 +279,7 @@
       "date": "2026-11-16",
       "band": "600_649",
       "quarter": "Q4 2026",
-      "forecast_as_of": "2026-11-09",
+      "forecast_as_of": "2026-11-16",
       "forecast": 445.0,
       "actual": 395.19,
       "error_cwt": -49.81
@@ -288,7 +288,7 @@
       "date": "2026-11-23",
       "band": "550_599",
       "quarter": "Q4 2026",
-      "forecast_as_of": "2026-11-09",
+      "forecast_as_of": "2026-11-23",
       "forecast": 468.0,
       "actual": 415.95,
       "error_cwt": -52.05
@@ -297,10 +297,28 @@
       "date": "2026-11-23",
       "band": "600_649",
       "quarter": "Q4 2026",
-      "forecast_as_of": "2026-11-09",
+      "forecast_as_of": "2026-11-23",
       "forecast": 445.0,
       "actual": 394.46,
       "error_cwt": -50.54
+    },
+    {
+      "date": "2026-11-30",
+      "band": "550_599",
+      "quarter": "Q4 2026",
+      "forecast_as_of": "2026-11-30",
+      "forecast": 468.0,
+      "actual": 422.54,
+      "error_cwt": -45.46
+    },
+    {
+      "date": "2026-11-30",
+      "band": "600_649",
+      "quarter": "Q4 2026",
+      "forecast_as_of": "2026-11-30",
+      "forecast": 445.0,
+      "actual": 371.58,
+      "error_cwt": -73.42
     }
   ],
   "note": "Metrics pair each realized mt_weekly steer wtd-avg with the HC quarterly forecast mid in effect that week. Driver regression (calf price ~ Choice-Select / feeder-corn / PTI / slaughter) is the next stage once a signifier time-series is logged. Treat metrics with n < 8 as indicative."
