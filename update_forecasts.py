@@ -33,6 +33,7 @@ import argparse
 import json
 import re
 import sys
+import time
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib import request, error
@@ -47,11 +48,24 @@ USER_AGENT = "hc-forecast-updater/1.0 (+https://github.com/fcrocker-nyc/dirk-ada
 # ---------- WP fetch ----------------------------------------------------------
 
 def fetch_recent_posts(limit: int = HISTORY_LIMIT) -> list[dict]:
+    # The WordPress.com edge cache can serve this REST query STALE for days
+    # (observed 2026-12-01: the 11-30 forecast post was live but the cached
+    # response still listed 11-23 as the newest). A per-run cache-buster
+    # query string forces a fresh origin fetch; no-cache headers alone do not.
     url = (
         f"{WP_API}?categories={CATEGORY_ID}"
         f"&per_page={limit}&orderby=date&order=desc&_fields=id,date,link,title,content,slug"
+        f"&_cb={int(time.time())}"
     )
-    req = request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
+    req = request.Request(
+        url,
+        headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "application/json",
+            "Cache-Control": "no-cache",
+            "Pragma": "no-cache",
+        },
+    )
     with request.urlopen(req, timeout=30) as resp:
         return json.load(resp)
 

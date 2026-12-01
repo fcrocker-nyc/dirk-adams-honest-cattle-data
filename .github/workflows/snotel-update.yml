@@ -39,8 +39,15 @@ jobs:
             git commit -m "auto update: SNOTEL refresh $(date -u +%Y-%m-%d)"
             # Rebase onto any commits that landed while the updater ran
             # (handles concurrent pushes during the ~6 min run window)
-            git pull --rebase origin main
-            git push
+            # Retry the rebase+push a few times: sibling bots push to main within
+            # minutes of each other, and a race between pull and push failed the
+            # 2026-11-01 Texas run ("cannot lock ref refs/heads/main").
+            n=0
+            until git pull --rebase origin main && git push; do
+              n=$((n+1))
+              if [ "$n" -ge 4 ]; then echo "push failed after $n attempts"; exit 1; fi
+              sleep $((15*n))
+            done
           else
             echo "No changes to commit."
           fi
