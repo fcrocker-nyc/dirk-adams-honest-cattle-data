@@ -24112,6 +24112,147 @@
     "parsed_at": "2026-12-01T00:53:52.355851Z"
   },
   {
+    "source_key": "bls_mon",
+    "auction": "Billings Livestock Commission (Monday)",
+    "report_id": "AMS_1775",
+    "sale_day": "Monday",
+    "channel": "auction",
+    "sale_date": "2026-11-30",
+    "total_receipts": 596,
+    "breakdown": {
+      "feeder": {
+        "head": 193,
+        "pct": 32.4
+      },
+      "slaughter": {
+        "head": 283,
+        "pct": 47.5
+      },
+      "replacement": {
+        "head": 120,
+        "pct": 20.1
+      }
+    },
+    "narrative": "Compared to last week: Feeder cattle were too lightly tested to develop any market trend. Weigh up cows sold on mostly moderate demand and light offerings. Feeding cow demand was stronger this sale as all buyers showed stronger demand for cows to feed. Canadian buyers were back in the market this week and they showed good demand for all cows suitable to feed. Feeding cows sold mostly 2.00-4.00 higher on all classes. Very few high quality cows were seen this week; cow quality was mostly average. Slaughter cows sold 3.00-5.00 higher on boning and lean cows. Breaking cows were too lightly tested to develop any market trend as most fleshy cows were purchased to feed. Slaughter bulls sold 2.00-4.00 higher in a narrow comparison. Weigh up conditions were mostly below average today as most cows were very full. Young age cows were too lightly tested to develop any market trend. Demand for cows to rebreed was light to moderate. Fewer takers were seen for this class of cows. Demand for bred cows was mostly moderate. Bred cow quality was mostly plain to average this week. Supply included: 32% Feeder Cattle (62% Steers, 30% Heifers, 8% Bulls); 47% Slaughter Cattle (93% Cows, 7% Bulls); 20% Replacement Cattle (61% Stock Cows, 18% Bred Cows, 6% Bred Heifers, 15% Open Heifers). Feeder cattle supply over 600 lbs was 24%.",
+    "summary": {
+      "steers": {
+        "400_499": {
+          "head": 24,
+          "wtd_avg_price": 461.79,
+          "price_low": 432.5,
+          "price_high": 512.5,
+          "thin": true
+        },
+        "500_549": {
+          "head": 4,
+          "wtd_avg_price": 415.0,
+          "price_low": 415.0,
+          "price_high": 415.0,
+          "thin": true
+        },
+        "550_599": {
+          "head": 2,
+          "wtd_avg_price": 380.0,
+          "price_low": 380.0,
+          "price_high": 380.0,
+          "thin": true
+        },
+        "600_649": {
+          "head": 4,
+          "wtd_avg_price": 350.0,
+          "price_low": 350.0,
+          "price_high": 350.0,
+          "thin": true
+        },
+        "650_699": {
+          "head": 12,
+          "wtd_avg_price": 330.0,
+          "price_low": 330.0,
+          "price_high": 330.0,
+          "thin": true
+        },
+        "550_649_combined": {
+          "head": 6,
+          "wtd_avg_price": 360.0,
+          "price_low": 350.0,
+          "price_high": 380.0,
+          "thin": true
+        },
+        "650_749": {
+          "head": 12,
+          "wtd_avg_price": 330.0,
+          "price_low": 330.0,
+          "price_high": 330.0,
+          "thin": true
+        }
+      },
+      "heifers": {
+        "400_499": {
+          "head": 7,
+          "wtd_avg_price": 403.52,
+          "price_low": 360.0,
+          "price_high": 425.0,
+          "thin": true
+        },
+        "500_549": {
+          "head": 9,
+          "wtd_avg_price": 339.09,
+          "price_low": 332.0,
+          "price_high": 351.0,
+          "thin": true
+        }
+      },
+      "cull_cows": {
+        "breaker_75_80": {
+          "head": 6,
+          "wtd_avg_price": 123.17,
+          "price_low": 109.0,
+          "price_high": 132.0,
+          "thin": true
+        },
+        "boner_80_85": {
+          "head": 91,
+          "wtd_avg_price": 129.58,
+          "price_low": 95.0,
+          "price_high": 142.0,
+          "thin": false
+        },
+        "lean_85_90": {
+          "head": 25,
+          "wtd_avg_price": 106.84,
+          "price_low": 67.5,
+          "price_high": 130.0,
+          "thin": true
+        },
+        "all": {
+          "head": 122,
+          "wtd_avg_price": 124.6,
+          "price_low": 67.5,
+          "price_high": 142.0,
+          "thin": false
+        }
+      },
+      "bulls": {
+        "slaughter": {
+          "head": 9,
+          "wtd_avg_price": 171.71,
+          "price_low": 155.0,
+          "price_high": 181.0,
+          "thin": true
+        },
+        "feeder": {
+          "head": 8,
+          "wtd_avg_price": 298.0,
+          "price_low": 236.0,
+          "price_high": 435.0,
+          "thin": true
+        }
+      }
+    },
+    "parsed_at": "2026-12-02T09:59:50.830262Z",
+    "entry_count": 33
+  },
+  {
     "source_key": "mt_weekly",
     "auction": "Montana Weekly Summary",
     "report_id": "AMS_1778",
@@ -24302,5 +24443,459 @@
     },
     "parsed_at": "2026-12-01T00:53:49.112703Z",
     "entry_count": 89
+  },
+  {
+    "source_key": "miles_city",
+    "auction": "Miles City Livestock Commission",
+    "report_id": "AMS_1773",
+    "sale_day": "Tuesday",
+    "channel": "auction",
+    "sale_date": "2026-12-01",
+    "total_receipts": 2475,
+    "breakdown": {
+      "feeder": {
+        "head": 2220,
+        "pct": 89.7
+      },
+      "slaughter": {
+        "head": 138,
+        "pct": 5.6
+      },
+      "replacement": {
+        "head": 117,
+        "pct": 4.7
+      }
+    },
+    "narrative": "Compared to last sale (11-24-26): Yearling steers and heifers were too lightly tested to develop any market trend. Most steer and heifer offerings this week were weaned while last weeks sale featured mostly unweaned calves, which makes comparisons difficult. Sharply higher undertones were noticed on both steer and heifer offerings. Most offerings were weaned for 45 days or longer. Several sets of weaned offerings were weaned outside on pasture or on the meadows. Many cattle were in light flesh as a result. Weigh and body conditions were both in the buyers favor this week and buyers responded very positively as they bid aggressively on all weaned offerings. Demand for weaned offerings was mostly good to very good. Demand for light weight offerings suitable to develop into yearlings was very good, with several buyers in the stands filling orders for southern wheat pastures or California grass. CME positions traded sharply higher today with the January through September 2027 contracts selling 5.00-6.00 higher. Market activity this week was mostly active with a larger pool of buyers noticed this week. Weigh up cows sold on mostly good demand for light offerings. Feeding cow demand was mostly good this week as a host of feeding cow buyers were in the stands actively bidding on cows. Feeding cows sold mostly 3.00-5.00 higher on all offerings. Demand from southern packers was very good as most cows and bulls were purchased to feed or slaughter in the south. Northern packers also showed stronger demand for cows as they competed with southern packers over both feeding and slaughter cow offerings. Private feeders were also active and showed good demand for cows to feed. Many private feeders continue to be willing to put lame or blemished cows on feed. Slaughter cows were too lightly tested to develop an accurate market trend, however higher undertones were noticed on all offerings. Very few cows were purchased for immediate harvest this week as feeding cow buyers pushed most cows over slaughter orders. Cows offered buyers average to attractive weigh conditions this sale. Slaughter bulls were mostly purchased to feed this week. Not enough bulls were purchased for slaughter to make an accurate market trend, however higher undertones were noticed. Young age cows were too lightly tested this week to develop an accurate market trend, however higher undertones were noticed. Quality was mostly average this week. Supply included: 90% Feeder Cattle (60% Steers, 40% Heifers, 1% Bulls); 6% Slaughter Cattle (84% Cows, 16% Bulls); 5% Replacement Cattle (59% Stock Cows, 9% Bred Cows, 5% Bred Heifers, 28% Open Heifers). Feeder cattle supply over 600 lbs was 37%.",
+    "summary": {
+      "steers": {
+        "under_400": {
+          "head": 34,
+          "wtd_avg_price": 589.69,
+          "price_low": 547.5,
+          "price_high": 680.0,
+          "thin": true
+        },
+        "400_499": {
+          "head": 95,
+          "wtd_avg_price": 528.65,
+          "price_low": 467.5,
+          "price_high": 615.0,
+          "thin": false
+        },
+        "500_549": {
+          "head": 299,
+          "wtd_avg_price": 466.78,
+          "price_low": 422.5,
+          "price_high": 489.0,
+          "thin": false
+        },
+        "550_599": {
+          "head": 178,
+          "wtd_avg_price": 431.03,
+          "price_low": 420.0,
+          "price_high": 446.0,
+          "thin": false
+        },
+        "600_649": {
+          "head": 188,
+          "wtd_avg_price": 405.28,
+          "price_low": 367.5,
+          "price_high": 419.5,
+          "thin": false
+        },
+        "650_699": {
+          "head": 322,
+          "wtd_avg_price": 390.49,
+          "price_low": 330.0,
+          "price_high": 405.5,
+          "thin": false
+        },
+        "700_749": {
+          "head": 45,
+          "wtd_avg_price": 371.52,
+          "price_low": 360.0,
+          "price_high": 373.0,
+          "thin": true
+        },
+        "750_799": {
+          "head": 6,
+          "wtd_avg_price": 343.0,
+          "price_low": 343.0,
+          "price_high": 343.0,
+          "thin": true
+        },
+        "550_649_combined": {
+          "head": 366,
+          "wtd_avg_price": 417.8,
+          "price_low": 367.5,
+          "price_high": 446.0,
+          "thin": false
+        },
+        "650_749": {
+          "head": 367,
+          "wtd_avg_price": 388.17,
+          "price_low": 330.0,
+          "price_high": 405.5,
+          "thin": false
+        },
+        "750_849": {
+          "head": 6,
+          "wtd_avg_price": 343.0,
+          "price_low": 343.0,
+          "price_high": 343.0,
+          "thin": true
+        }
+      },
+      "heifers": {
+        "under_400": {
+          "head": 54,
+          "wtd_avg_price": 531.2,
+          "price_low": 500.0,
+          "price_high": 605.0,
+          "thin": false
+        },
+        "400_499": {
+          "head": 206,
+          "wtd_avg_price": 462.78,
+          "price_low": 400.0,
+          "price_high": 525.0,
+          "thin": false
+        },
+        "500_549": {
+          "head": 120,
+          "wtd_avg_price": 411.32,
+          "price_low": 397.5,
+          "price_high": 432.5,
+          "thin": false
+        },
+        "550_599": {
+          "head": 253,
+          "wtd_avg_price": 380.49,
+          "price_low": 369.0,
+          "price_high": 402.0,
+          "thin": false
+        },
+        "600_649": {
+          "head": 23,
+          "wtd_avg_price": 343.54,
+          "price_low": 337.5,
+          "price_high": 353.0,
+          "thin": true
+        },
+        "650_699": {
+          "head": 114,
+          "wtd_avg_price": 350.16,
+          "price_low": 343.0,
+          "price_high": 380.0,
+          "thin": false
+        },
+        "700_749": {
+          "head": 5,
+          "wtd_avg_price": 315.0,
+          "price_low": 315.0,
+          "price_high": 315.0,
+          "thin": true
+        },
+        "550_649_combined": {
+          "head": 276,
+          "wtd_avg_price": 377.41,
+          "price_low": 337.5,
+          "price_high": 402.0,
+          "thin": false
+        },
+        "650_749": {
+          "head": 119,
+          "wtd_avg_price": 348.68,
+          "price_low": 315.0,
+          "price_high": 380.0,
+          "thin": false
+        }
+      },
+      "cull_cows": {
+        "breaker_75_80": {
+          "head": 6,
+          "wtd_avg_price": 118.89,
+          "price_low": 115.5,
+          "price_high": 125.0,
+          "thin": true
+        },
+        "boner_80_85": {
+          "head": 43,
+          "wtd_avg_price": 128.39,
+          "price_low": 102.5,
+          "price_high": 139.5,
+          "thin": true
+        },
+        "lean_85_90": {
+          "head": 37,
+          "wtd_avg_price": 118.27,
+          "price_low": 87.5,
+          "price_high": 142.5,
+          "thin": true
+        },
+        "all": {
+          "head": 86,
+          "wtd_avg_price": 123.37,
+          "price_low": 87.5,
+          "price_high": 142.5,
+          "thin": false
+        }
+      },
+      "bulls": {
+        "slaughter": {
+          "head": 16,
+          "wtd_avg_price": 162.41,
+          "price_low": 142.5,
+          "price_high": 178.0,
+          "thin": true
+        },
+        "feeder": {
+          "head": 15,
+          "wtd_avg_price": 346.0,
+          "price_low": 346.0,
+          "price_high": 346.0,
+          "thin": true
+        }
+      }
+    },
+    "parsed_at": "2026-12-02T09:59:49.704795Z",
+    "entry_count": 75
+  },
+  {
+    "source_key": "mt_composite",
+    "auction": "Montana statewide composite (USDA per-barn reports)",
+    "report_id": "AMS_1775+AMS_1773",
+    "sale_day": "Saturday",
+    "channel": "auction",
+    "period_start": "11/29/2026",
+    "period_end": "12/5/2026",
+    "sale_date": "2026-12-05",
+    "total_receipts": 3071,
+    "breakdown": {
+      "feeder": {
+        "head": 2413,
+        "pct": 78.6
+      },
+      "slaughter": {
+        "head": 421,
+        "pct": 13.7
+      },
+      "replacement": {
+        "head": 237,
+        "pct": 7.7
+      }
+    },
+    "components": [
+      {
+        "key": "bls_mon",
+        "report_id": "AMS_1775",
+        "auction": "Billings Livestock Commission (Monday)",
+        "sale_date": "2026-11-30",
+        "total_receipts": 596
+      },
+      {
+        "key": "miles_city",
+        "report_id": "AMS_1773",
+        "auction": "Miles City Livestock Commission",
+        "sale_date": "2026-12-01",
+        "total_receipts": 2475
+      }
+    ],
+    "note": "Built from the USDA per-barn reports for this week, which AMS_1778 sums. Preliminary until AMS_1778 posts the Monday after the week; see usda_check.",
+    "summary": {
+      "steers": {
+        "400_499": {
+          "head": 119,
+          "wtd_avg_price": 515.16,
+          "price_low": 432.5,
+          "price_high": 615.0,
+          "thin": false
+        },
+        "500_549": {
+          "head": 303,
+          "wtd_avg_price": 466.1,
+          "price_low": 415.0,
+          "price_high": 489.0,
+          "thin": false
+        },
+        "550_599": {
+          "head": 180,
+          "wtd_avg_price": 430.47,
+          "price_low": 380.0,
+          "price_high": 446.0,
+          "thin": false
+        },
+        "600_649": {
+          "head": 192,
+          "wtd_avg_price": 404.13,
+          "price_low": 350.0,
+          "price_high": 419.5,
+          "thin": false
+        },
+        "650_699": {
+          "head": 334,
+          "wtd_avg_price": 388.32,
+          "price_low": 330.0,
+          "price_high": 405.5,
+          "thin": false
+        },
+        "under_400": {
+          "head": 34,
+          "wtd_avg_price": 589.69,
+          "price_low": 547.5,
+          "price_high": 680.0,
+          "thin": true
+        },
+        "700_749": {
+          "head": 45,
+          "wtd_avg_price": 371.52,
+          "price_low": 360.0,
+          "price_high": 373.0,
+          "thin": true
+        },
+        "750_799": {
+          "head": 6,
+          "wtd_avg_price": 343.0,
+          "price_low": 343.0,
+          "price_high": 343.0,
+          "thin": true
+        },
+        "550_649_combined": {
+          "head": 372,
+          "wtd_avg_price": 416.87,
+          "price_low": 350.0,
+          "price_high": 446.0,
+          "thin": false
+        },
+        "650_749": {
+          "head": 379,
+          "wtd_avg_price": 386.32,
+          "price_low": 330.0,
+          "price_high": 405.5,
+          "thin": false
+        },
+        "750_849": {
+          "head": 6,
+          "wtd_avg_price": 343.0,
+          "price_low": 343.0,
+          "price_high": 343.0,
+          "thin": true
+        }
+      },
+      "heifers": {
+        "400_499": {
+          "head": 213,
+          "wtd_avg_price": 460.83,
+          "price_low": 360.0,
+          "price_high": 525.0,
+          "thin": false
+        },
+        "500_549": {
+          "head": 129,
+          "wtd_avg_price": 406.28,
+          "price_low": 332.0,
+          "price_high": 432.5,
+          "thin": false
+        },
+        "under_400": {
+          "head": 54,
+          "wtd_avg_price": 531.2,
+          "price_low": 500.0,
+          "price_high": 605.0,
+          "thin": false
+        },
+        "550_599": {
+          "head": 253,
+          "wtd_avg_price": 380.49,
+          "price_low": 369.0,
+          "price_high": 402.0,
+          "thin": false
+        },
+        "600_649": {
+          "head": 23,
+          "wtd_avg_price": 343.54,
+          "price_low": 337.5,
+          "price_high": 353.0,
+          "thin": true
+        },
+        "650_699": {
+          "head": 114,
+          "wtd_avg_price": 350.16,
+          "price_low": 343.0,
+          "price_high": 380.0,
+          "thin": false
+        },
+        "700_749": {
+          "head": 5,
+          "wtd_avg_price": 315.0,
+          "price_low": 315.0,
+          "price_high": 315.0,
+          "thin": true
+        },
+        "550_649_combined": {
+          "head": 276,
+          "wtd_avg_price": 377.41,
+          "price_low": 337.5,
+          "price_high": 402.0,
+          "thin": false
+        },
+        "650_749": {
+          "head": 119,
+          "wtd_avg_price": 348.68,
+          "price_low": 315.0,
+          "price_high": 380.0,
+          "thin": false
+        }
+      },
+      "cull_cows": {
+        "breaker_75_80": {
+          "head": 12,
+          "wtd_avg_price": 121.03,
+          "price_low": 109.0,
+          "price_high": 132.0,
+          "thin": true
+        },
+        "boner_80_85": {
+          "head": 134,
+          "wtd_avg_price": 129.19,
+          "price_low": 95.0,
+          "price_high": 142.0,
+          "thin": false
+        },
+        "lean_85_90": {
+          "head": 62,
+          "wtd_avg_price": 113.66,
+          "price_low": 67.5,
+          "price_high": 142.5,
+          "thin": false
+        },
+        "all": {
+          "head": 208,
+          "wtd_avg_price": 124.09,
+          "price_low": 67.5,
+          "price_high": 142.5,
+          "thin": false
+        }
+      },
+      "bulls": {
+        "slaughter": {
+          "head": 25,
+          "wtd_avg_price": 165.76,
+          "price_low": 142.5,
+          "price_high": 181.0,
+          "thin": true
+        },
+        "feeder": {
+          "head": 23,
+          "wtd_avg_price": 329.3,
+          "price_low": 236.0,
+          "price_high": 435.0,
+          "thin": true
+        }
+      }
+    },
+    "entry_count": 108,
+    "parsed_at": "2026-12-02T09:59:52.344087Z"
   }
 ]
