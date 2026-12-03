@@ -6,35 +6,35 @@
   "channel": "video",
   "base": "Cottonwood, CA",
   "owner_group": "independent",
-  "sale_date": "2026-11-06",
-  "receipts_offered": 4410,
-  "total_receipts": 2692,
+  "sale_date": "2026-12-02",
+  "receipts_offered": 15292,
+  "total_receipts": 13993,
   "breakdown": {
     "feeder": {
-      "head": 2364,
-      "pct": 87.82
+      "head": 11495,
+      "pct": 82.15
     },
     "replacement": {
-      "head": 328,
-      "pct": 12.18
+      "head": 2498,
+      "pct": 17.85
     }
   },
-  "narrative": "Feeder steers and heifers lightly tested and not enough comparable Current FOB trades to test trends. Demand and seller interest moderate as cattle futures continue to trend lower. Deliveries are current thru December 2026. Current delivery is 14 days from sale date and is up to and including November 20th. Supply included: 85% Feeder Cattle (19% Steers, 12% Heifers, 41% Beef/Dairy Steers, 27% Beef/Dairy Heifers); 15% Replacement Cattle (29% Bred Cows, 67% Bred Heifers, 4% Cow-Calf Pairs). Feeder cattle over 600 lbs was 44%. Feeder Cattle prices FOB based on net weights after a 0-4% pencil shrink or equivalent, with a 14-25 cent slide > 600 lbs and 22-30 cent slide < 600 lbs.",
-  "mt_region_label": null,
-  "has_mt_region": false,
+  "narrative": "Not enough Feeder steers and heifers last sale (4 weeks ago) to compare Current FOB trades with and test trends. Demand and seller interest moderate to good even as feeder cattle futures closed limit lower today. Deliveries are current thru March 2027. Current delivery is 14 days from sale date and is up to and including December 16th. Supply included: 81% Feeder Cattle (65% Steers, 22% Heifers, 9% Beef/Dairy Steers, 4% Beef/Dairy Heifers); 19% Replacement Cattle (53% Bred Cows, 36% Bred Heifers, 11% Cow-Calf Pairs, 1% Heifer Pairs). Feeder cattle over 600 lbs was 55%. Feeder Cattle prices FOB based on net weights after a 2-3% pencil shrink or equivalent, with a 14-26 cent slide > 600 lbs and 18-50 cent slide < 600 lbs.",
+  "mt_region_label": "North Central (CO, IA, MT, ND, NE, SD, WY)",
+  "has_mt_region": true,
   "mt_region_note": "USDA groups Montana cattle into this multi-state region; figures are regional, not Montana-only.",
   "terms": {
-    "pencil_shrink_pct": "0-4",
-    "slide_over_600_cents": "14-25",
-    "slide_under_600_cents": "22-30",
+    "pencil_shrink_pct": "2-3",
+    "slide_over_600_cents": "14-26",
+    "slide_under_600_cents": "18-50",
     "fob_net_weights": true,
-    "current_delivery": "14 days from sale date and is up to and including November 20th",
-    "delivery_window": "current thru December 2026"
+    "current_delivery": "14 days from sale date and is up to and including December 16th",
+    "delivery_window": "current thru March 2027"
   },
   "entries": [],
   "summary": {
     "steers": {},
     "heifers": {}
   },
-  "parsed_at": "2026-11-07T17:19:54.202703Z"
+  "parsed_at": "2026-12-03T14:23:00.868192Z"
 }

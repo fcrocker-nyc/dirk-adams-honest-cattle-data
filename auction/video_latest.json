@@ -1,544 +1,42 @@
 {
-  "source_key": "superior",
-  "auction": "Superior Livestock Auction",
-  "report_id": "AMS_2713",
-  "sale_day": "Ongoing",
+  "source_key": "wvm",
+  "auction": "Western Video Market",
+  "report_id": "AMS_3242",
+  "sale_day": "Seasonal",
   "channel": "video",
-  "base": "Fort Worth, TX",
+  "base": "Cottonwood, CA",
   "owner_group": "independent",
-  "sale_date": "2026-11-20",
-  "receipts_offered": 22130,
-  "total_receipts": 17406,
+  "sale_date": "2026-12-02",
+  "receipts_offered": 15292,
+  "total_receipts": 13993,
   "breakdown": {
     "feeder": {
-      "head": 16791,
-      "pct": 96.47
+      "head": 11495,
+      "pct": 82.15
     },
     "replacement": {
-      "head": 615,
-      "pct": 3.53
+      "head": 2498,
+      "pct": 17.85
     }
   },
-  "narrative": "Compared to the last sale: Current FOB trades of feeder steers and heifers lightly tested but few sold 8.00-12.00 higher. Not enough comparable calf trades to test trends. Demand moderate to good. Seller interest moderate. Supplies becoming lighter as we head into the holiday season. Cattle futures remain extremely volatile and has everyone guessing. Timely rains has turned wheat pasture conditions around in the midwest and this has improve demand for calves. Supply included: 59 percent from the South Central region, 18 percent from the North Central region, 14 percent from the South East, 8 percent from the West region, and <1 percent for the Northeastern region. Current delivery is 14 day for the day of the sale and is up to and including December 3, 2026. Deliveries are current through February 2027. Supply included: 95% Feeder Cattle (50% Steers, 3% Dairy Steers, 30% Heifers, 8% Beef/Dairy Steers, 9% Beef/Dairy Heifers); 5% Replacement Cattle (36% Bred Cows, 60% Bred Heifers, 3% Cow-Calf Pairs, 1% Heifer Pairs). Feeder cattle over 600 lbs was 63%. Feeder Cattle prices FOB based on net weights after a 0-3% pencil shrink or equivalent, with up to a 40 cent slide > 600 lbs and up to a 50 cent slide < 600 lbs. Some cattle sold with the Superior Right Slide and were slid .90-1.40 per pound.",
+  "narrative": "Not enough Feeder steers and heifers last sale (4 weeks ago) to compare Current FOB trades with and test trends. Demand and seller interest moderate to good even as feeder cattle futures closed limit lower today. Deliveries are current thru March 2027. Current delivery is 14 days from sale date and is up to and including December 16th. Supply included: 81% Feeder Cattle (65% Steers, 22% Heifers, 9% Beef/Dairy Steers, 4% Beef/Dairy Heifers); 19% Replacement Cattle (53% Bred Cows, 36% Bred Heifers, 11% Cow-Calf Pairs, 1% Heifer Pairs). Feeder cattle over 600 lbs was 55%. Feeder Cattle prices FOB based on net weights after a 2-3% pencil shrink or equivalent, with a 14-26 cent slide > 600 lbs and 18-50 cent slide < 600 lbs.",
   "mt_region_label": "North Central (CO, IA, MT, ND, NE, SD, WY)",
   "has_mt_region": true,
   "mt_region_note": "USDA groups Montana cattle into this multi-state region; figures are regional, not Montana-only.",
   "terms": {
-    "pencil_shrink_pct": "0-3",
-    "slide_over_600_cents": "40",
-    "slide_under_600_cents": "50",
+    "pencil_shrink_pct": "2-3",
+    "slide_over_600_cents": "14-26",
+    "slide_under_600_cents": "18-50",
     "fob_net_weights": true,
-    "current_delivery": "14 day for the day of the sale and is up to and including December 3, 2026",
-    "delivery_window": "current through February 2027"
+    "current_delivery": "14 days from sale date and is up to and including December 16th",
+    "delivery_window": "current thru March 2027"
   },
-  "entries": [
-    {
-      "type": "STEERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 23,
-      "wt_low": 550,
-      "wt_high": 550,
-      "avg_wt": 550,
-      "price_low": 411.0,
-      "price_high": 411.0,
-      "avg_price": 411.0,
-      "delivery": "Current",
-      "note": "Value Added"
-    },
-    {
-      "type": "STEERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 68,
-      "wt_low": 585,
-      "wt_high": 585,
-      "avg_wt": 585,
-      "price_low": 416.0,
-      "price_high": 422.5,
-      "avg_price": 418.39,
-      "note": "Split Loads"
-    },
-    {
-      "type": "STEERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 86,
-      "wt_low": 600,
-      "wt_high": 600,
-      "avg_wt": 600,
-      "price_low": 388.0,
-      "price_high": 388.0,
-      "avg_price": 388.0
-    },
-    {
-      "type": "STEERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 155,
-      "wt_low": 675,
-      "wt_high": 675,
-      "avg_wt": 675,
-      "price_low": 348.0,
-      "price_high": 348.0,
-      "avg_price": 348.0
-    },
-    {
-      "type": "STEERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 182,
-      "wt_low": 700,
-      "wt_high": 730,
-      "avg_wt": 711,
-      "price_low": 379.0,
-      "price_high": 390.0,
-      "avg_price": 385.9,
-      "note": "Value Added"
-    },
-    {
-      "type": "STEERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 180,
-      "wt_low": 885,
-      "wt_high": 885,
-      "avg_wt": 885,
-      "price_low": 338.0,
-      "price_high": 338.0,
-      "avg_price": 338.0
-    },
-    {
-      "type": "STEERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 72,
-      "wt_low": 635,
-      "wt_high": 635,
-      "avg_wt": 635,
-      "price_low": 389.0,
-      "price_high": 389.0,
-      "avg_price": 389.0,
-      "delivery": "Dec"
-    },
-    {
-      "type": "STEERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 180,
-      "wt_low": 800,
-      "wt_high": 800,
-      "avg_wt": 800,
-      "price_low": 351.5,
-      "price_high": 351.5,
-      "avg_price": 351.5
-    },
-    {
-      "type": "STEERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 150,
-      "wt_low": 700,
-      "wt_high": 700,
-      "avg_wt": 700,
-      "price_low": 368.0,
-      "price_high": 368.0,
-      "avg_price": 368.0,
-      "delivery": "Nov-Dec"
-    },
-    {
-      "type": "STEERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 320,
-      "wt_low": 650,
-      "wt_high": 650,
-      "avg_wt": 650,
-      "price_low": 397.5,
-      "price_high": 397.5,
-      "avg_price": 397.5,
-      "delivery": "Dec"
-    },
-    {
-      "type": "STEERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 240,
-      "wt_low": 650,
-      "wt_high": 650,
-      "avg_wt": 650,
-      "price_low": 400.0,
-      "price_high": 400.0,
-      "avg_price": 400.0,
-      "delivery": "Jan"
-    },
-    {
-      "type": "STEERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 320,
-      "wt_low": 650,
-      "wt_high": 650,
-      "avg_wt": 650,
-      "price_low": 399.0,
-      "price_high": 399.0,
-      "avg_price": 399.0,
-      "delivery": "Feb"
-    },
-    {
-      "type": "STEERS",
-      "grade": "Medium and Large 1-2",
-      "pricing": "cwt",
-      "head": 150,
-      "wt_low": 700,
-      "wt_high": 700,
-      "avg_wt": 700,
-      "price_low": 368.0,
-      "price_high": 368.0,
-      "avg_price": 368.0,
-      "delivery": "Nov-Dec"
-    },
-    {
-      "type": "STEERS",
-      "grade": "Medium and Large 1-2",
-      "pricing": "cwt",
-      "head": 320,
-      "wt_low": 650,
-      "wt_high": 650,
-      "avg_wt": 650,
-      "price_low": 397.5,
-      "price_high": 397.5,
-      "avg_price": 397.5,
-      "delivery": "Dec"
-    },
-    {
-      "type": "STEERS",
-      "grade": "Medium and Large 1-2",
-      "pricing": "cwt",
-      "head": 240,
-      "wt_low": 650,
-      "wt_high": 650,
-      "avg_wt": 650,
-      "price_low": 400.0,
-      "price_high": 400.0,
-      "avg_price": 400.0,
-      "delivery": "Jan"
-    },
-    {
-      "type": "STEERS",
-      "grade": "Medium and Large 1-2",
-      "pricing": "cwt",
-      "head": 320,
-      "wt_low": 650,
-      "wt_high": 650,
-      "avg_wt": 650,
-      "price_low": 399.0,
-      "price_high": 399.0,
-      "avg_price": 399.0,
-      "delivery": "Feb"
-    },
-    {
-      "type": "HEIFERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 40,
-      "wt_low": 545,
-      "wt_high": 545,
-      "avg_wt": 545,
-      "price_low": 386.0,
-      "price_high": 386.0,
-      "avg_price": 386.0,
-      "delivery": "Current",
-      "note": "Split Loads"
-    },
-    {
-      "type": "HEIFERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 30,
-      "wt_low": 560,
-      "wt_high": 560,
-      "avg_wt": 560,
-      "price_low": 391.0,
-      "price_high": 391.0,
-      "avg_price": 391.0,
-      "note": "Value Added"
-    },
-    {
-      "type": "HEIFERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 55,
-      "wt_low": 585,
-      "wt_high": 585,
-      "avg_wt": 585,
-      "price_low": 402.5,
-      "price_high": 402.5,
-      "avg_price": 402.5,
-      "note": "Split Loads"
-    },
-    {
-      "type": "HEIFERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 155,
-      "wt_low": 650,
-      "wt_high": 650,
-      "avg_wt": 650,
-      "price_low": 330.0,
-      "price_high": 330.0,
-      "avg_price": 330.0
-    },
-    {
-      "type": "HEIFERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 300,
-      "wt_low": 720,
-      "wt_high": 720,
-      "avg_wt": 720,
-      "price_low": 360.0,
-      "price_high": 360.0,
-      "avg_price": 360.0
-    },
-    {
-      "type": "HEIFERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 49,
-      "wt_low": 950,
-      "wt_high": 950,
-      "avg_wt": 950,
-      "price_low": 302.0,
-      "price_high": 302.0,
-      "avg_price": 302.0
-    },
-    {
-      "type": "HEIFERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 160,
-      "wt_low": 675,
-      "wt_high": 675,
-      "avg_wt": 675,
-      "price_low": 349.0,
-      "price_high": 349.0,
-      "avg_price": 349.0,
-      "delivery": "Nov-Dec"
-    },
-    {
-      "type": "HEIFERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 320,
-      "wt_low": 625,
-      "wt_high": 625,
-      "avg_wt": 625,
-      "price_low": 370.0,
-      "price_high": 370.0,
-      "avg_price": 370.0,
-      "delivery": "Dec"
-    },
-    {
-      "type": "HEIFERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 240,
-      "wt_low": 625,
-      "wt_high": 625,
-      "avg_wt": 625,
-      "price_low": 371.0,
-      "price_high": 371.0,
-      "avg_price": 371.0,
-      "delivery": "Jan"
-    },
-    {
-      "type": "HEIFERS",
-      "grade": "Medium and Large 1",
-      "pricing": "cwt",
-      "head": 320,
-      "wt_low": 625,
-      "wt_high": 625,
-      "avg_wt": 625,
-      "price_low": 370.0,
-      "price_high": 370.0,
-      "avg_price": 370.0,
-      "delivery": "Feb",
-      "note": "South Central"
-    },
-    {
-      "type": "HEIFERS",
-      "grade": "Medium and Large 1-2",
-      "pricing": "cwt",
-      "head": 160,
-      "wt_low": 675,
-      "wt_high": 675,
-      "avg_wt": 675,
-      "price_low": 349.0,
-      "price_high": 349.0,
-      "avg_price": 349.0,
-      "delivery": "Nov-Dec"
-    },
-    {
-      "type": "HEIFERS",
-      "grade": "Medium and Large 1-2",
-      "pricing": "cwt",
-      "head": 320,
-      "wt_low": 625,
-      "wt_high": 625,
-      "avg_wt": 625,
-      "price_low": 370.0,
-      "price_high": 370.0,
-      "avg_price": 370.0,
-      "delivery": "Dec"
-    },
-    {
-      "type": "HEIFERS",
-      "grade": "Medium and Large 1-2",
-      "pricing": "cwt",
-      "head": 240,
-      "wt_low": 625,
-      "wt_high": 625,
-      "avg_wt": 625,
-      "price_low": 371.0,
-      "price_high": 371.0,
-      "avg_price": 371.0,
-      "delivery": "Jan"
-    },
-    {
-      "type": "HEIFERS",
-      "grade": "Medium and Large 1-2",
-      "pricing": "cwt",
-      "head": 320,
-      "wt_low": 625,
-      "wt_high": 625,
-      "avg_wt": 625,
-      "price_low": 370.0,
-      "price_high": 370.0,
-      "avg_price": 370.0,
-      "delivery": "Feb",
-      "note": "South Central"
-    }
-  ],
+  "entries": [],
   "summary": {
-    "steers": {
-      "550_599": {
-        "head": 91,
-        "wtd_avg_price": 416.52,
-        "price_low": 411.0,
-        "price_high": 422.5,
-        "thin": false
-      },
-      "600_649": {
-        "head": 158,
-        "wtd_avg_price": 388.46,
-        "price_low": 388.0,
-        "price_high": 389.0,
-        "thin": false
-      },
-      "650_699": {
-        "head": 1915,
-        "wtd_avg_price": 394.62,
-        "price_low": 348.0,
-        "price_high": 400.0,
-        "thin": false
-      },
-      "700_749": {
-        "head": 482,
-        "wtd_avg_price": 374.76,
-        "price_low": 368.0,
-        "price_high": 390.0,
-        "thin": false
-      },
-      "800_899": {
-        "head": 360,
-        "wtd_avg_price": 344.75,
-        "price_low": 338.0,
-        "price_high": 351.5,
-        "thin": false
-      },
-      "550_649_combined": {
-        "head": 249,
-        "wtd_avg_price": 398.71,
-        "price_low": 388.0,
-        "price_high": 422.5,
-        "thin": false
-      },
-      "650_749": {
-        "head": 2397,
-        "wtd_avg_price": 390.63,
-        "price_low": 348.0,
-        "price_high": 400.0,
-        "thin": false
-      },
-      "750_849": {
-        "head": 360,
-        "wtd_avg_price": 344.75,
-        "price_low": 338.0,
-        "price_high": 351.5,
-        "thin": false
-      }
-    },
-    "heifers": {
-      "500_549": {
-        "head": 40,
-        "wtd_avg_price": 386.0,
-        "price_low": 386.0,
-        "price_high": 386.0,
-        "thin": true
-      },
-      "550_599": {
-        "head": 85,
-        "wtd_avg_price": 398.44,
-        "price_low": 391.0,
-        "price_high": 402.5,
-        "thin": false
-      },
-      "650_699": {
-        "head": 475,
-        "wtd_avg_price": 342.8,
-        "price_low": 330.0,
-        "price_high": 349.0,
-        "thin": false
-      },
-      "700_749": {
-        "head": 300,
-        "wtd_avg_price": 360.0,
-        "price_low": 360.0,
-        "price_high": 360.0,
-        "thin": false
-      },
-      "900_plus": {
-        "head": 49,
-        "wtd_avg_price": 302.0,
-        "price_low": 302.0,
-        "price_high": 302.0,
-        "thin": true
-      },
-      "600_649": {
-        "head": 1760,
-        "wtd_avg_price": 370.27,
-        "price_low": 370.0,
-        "price_high": 371.0,
-        "thin": false
-      },
-      "550_649_combined": {
-        "head": 1845,
-        "wtd_avg_price": 371.57,
-        "price_low": 370.0,
-        "price_high": 402.5,
-        "thin": false
-      },
-      "650_749": {
-        "head": 775,
-        "wtd_avg_price": 349.46,
-        "price_low": 330.0,
-        "price_high": 360.0,
-        "thin": false
-      }
-    }
+    "steers": {},
+    "heifers": {}
   },
-  "parsed_at": "2026-11-20T19:33:05.957426Z",
+  "parsed_at": "2026-12-03T14:23:00.868192Z",
   "series_roster": [
     {
       "key": "nlva",
@@ -563,8 +61,8 @@
   ],
   "season": {
     "in_season_window": false,
-    "latest_sale_date": "2026-11-20",
-    "days_since_latest": 12,
+    "latest_sale_date": "2026-12-02",
+    "days_since_latest": 1,
     "stale": false,
     "banner": "Off-season — video auctions are seasonal (≈April–October). Figures are from the most recent sales."
   },
@@ -617,14 +115,14 @@
       "base": "Cottonwood, CA",
       "owner_group": "independent",
       "report_id": "AMS_3242",
-      "sale_date": "2026-11-06",
-      "has_mt_region": false,
-      "pencil_shrink_pct": "0-4",
-      "slide_over_600_cents": "14-25",
-      "slide_under_600_cents": "22-30",
+      "sale_date": "2026-12-02",
+      "has_mt_region": true,
+      "pencil_shrink_pct": "2-3",
+      "slide_over_600_cents": "14-26",
+      "slide_under_600_cents": "18-50",
       "fob_net_weights": true,
-      "current_delivery": "14 days from sale date and is up to and including November 20th",
-      "delivery_window": "current thru December 2026"
+      "current_delivery": "14 days from sale date and is up to and including December 16th",
+      "delivery_window": "current thru March 2027"
     }
   ],
   "houses": [
