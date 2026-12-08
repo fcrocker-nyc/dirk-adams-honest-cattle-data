@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06",
-  "generated_utc": "2026-12-06T22:46:03Z",
+  "updated": "2026-12-08",
+  "generated_utc": "2026-12-08T04:56:31Z",
   "method_url": "https://honestcattle.net/measuring-montana-moisture/",
   "source": "NOAA Climate Prediction Center outlook odds applied to the county's 1991-2020 precipitation record (NOAA NCEI nClimDiv). A tilt in the odds, not a promise; confidence fades with distance.",
   "note": "Inches are county-wide averages that include mountain ground, so valley and bench ranches usually receive less. Percent of normal carries over better than the inches.",
@@ -361,9 +361,9 @@
           "months": 1,
           "window": "December 2026",
           "normal_in": 0.43,
-          "expected_in": 0.38,
-          "pct_of_normal": 88,
-          "lean": "Leans dry",
+          "expected_in": 0.4,
+          "pct_of_normal": 93,
+          "lean": "Slight dry lean",
           "confidence": "Moderate"
         },
         {
@@ -398,11 +398,11 @@
         }
       ],
       "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_monthly": "Nov 19, 2026",
       "odds_1_month": {
-        "drier": 40,
+        "drier": 37,
         "near": 34,
-        "wetter": 26
+        "wetter": 29
       },
       "odds_3_month": {
         "drier": 33,
@@ -418,7 +418,7 @@
         "near": 34,
         "wetter": 31
       },
-      "temperature_note": "December 2026 leans warmer than normal (50% chance of a warmer-than-normal month); Dec 2026–Feb 2027 slight lean warmer than normal (37% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
+      "temperature_note": "December 2026 leans warmer than normal (45% chance of a warmer-than-normal month); Dec 2026–Feb 2027 slight lean warmer than normal (37% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
     },
     "cascade": {
       "county": "cascade",
@@ -430,9 +430,9 @@
           "months": 1,
           "window": "December 2026",
           "normal_in": 0.73,
-          "expected_in": 0.71,
-          "pct_of_normal": 98,
-          "lean": "Slight dry lean",
+          "expected_in": 0.65,
+          "pct_of_normal": 89,
+          "lean": "Leans dry",
           "confidence": "Moderate"
         },
         {
@@ -467,11 +467,11 @@
         }
       ],
       "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_monthly": "Nov 19, 2026",
       "odds_1_month": {
-        "drier": 35,
-        "near": 34,
-        "wetter": 31
+        "drier": 43,
+        "near": 33,
+        "wetter": 24
       },
       "odds_3_month": {
         "drier": 53,
