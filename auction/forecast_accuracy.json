@@ -1,63 +1,63 @@
 {
-  "generated_at": "2026-12-06T19:48:08.098708+00:00",
+  "generated_at": "2026-12-08T01:09:18.546682+00:00",
   "realized_source": "mt_weekly",
   "forecast_field": "steer mid, $/cwt",
   "min_n_for_significance": 8,
   "overall": {
-    "n": 29,
-    "bias_cwt": -46.61,
-    "mpe_pct": -11.7,
-    "mad_cwt": 49.6,
-    "mape_pct": 12.27,
-    "mse": 2851.82,
-    "rmse_cwt": 53.4,
+    "n": 31,
+    "bias_cwt": -46.56,
+    "mpe_pct": -11.66,
+    "mad_cwt": 49.36,
+    "mape_pct": 12.2,
+    "mse": 2804.06,
+    "rmse_cwt": 52.95,
     "sufficient": true,
     "calibration": {
-      "n": 29,
-      "slope": 1.596,
-      "intercept_cwt": -322.91,
-      "r_squared": 0.571,
+      "n": 31,
+      "slope": 1.575,
+      "intercept_cwt": -312.95,
+      "r_squared": 0.573,
       "sufficient": true
     }
   },
   "by_band": {
     "550_599": {
-      "n": 15,
+      "n": 16,
       "bias_cwt": -44.14,
-      "mpe_pct": -10.79,
-      "mad_cwt": 49.26,
-      "mape_pct": 11.77,
-      "mse": 2843.71,
-      "rmse_cwt": 53.33,
+      "mpe_pct": -10.77,
+      "mad_cwt": 48.94,
+      "mape_pct": 11.69,
+      "mse": 2788.13,
+      "rmse_cwt": 52.8,
       "sufficient": true,
       "calibration": {
-        "n": 15,
-        "slope": 2.179,
-        "intercept_cwt": -605.01,
-        "r_squared": 0.41,
+        "n": 16,
+        "slope": 2.142,
+        "intercept_cwt": -586.63,
+        "r_squared": 0.408,
         "sufficient": true
       }
     },
     "600_649": {
-      "n": 14,
-      "bias_cwt": -49.25,
-      "mpe_pct": -12.66,
-      "mad_cwt": 49.96,
-      "mape_pct": 12.8,
-      "mse": 2860.51,
-      "rmse_cwt": 53.48,
+      "n": 15,
+      "bias_cwt": -49.15,
+      "mpe_pct": -12.61,
+      "mad_cwt": 49.8,
+      "mape_pct": 12.75,
+      "mse": 2821.05,
+      "rmse_cwt": 53.11,
       "sufficient": true,
       "calibration": {
-        "n": 14,
-        "slope": 1.847,
-        "intercept_cwt": -431.32,
-        "r_squared": 0.697,
+        "n": 15,
+        "slope": 1.832,
+        "intercept_cwt": -424.32,
+        "r_squared": 0.695,
         "sufficient": true
       }
     }
   },
-  "n_forecasts_available": 29,
-  "n_realized_obs": 181,
+  "n_forecasts_available": 30,
+  "n_realized_obs": 183,
   "pairs": [
     {
       "date": "2026-05-04",
@@ -319,6 +319,24 @@
       "forecast": 445.0,
       "actual": 371.58,
       "error_cwt": -73.42
+    },
+    {
+      "date": "2026-12-07",
+      "band": "550_599",
+      "quarter": "Q4 2026",
+      "forecast_as_of": "2026-12-07",
+      "forecast": 468.0,
+      "actual": 423.79,
+      "error_cwt": -44.21
+    },
+    {
+      "date": "2026-12-07",
+      "band": "600_649",
+      "quarter": "Q4 2026",
+      "forecast_as_of": "2026-12-07",
+      "forecast": 445.0,
+      "actual": 397.37,
+      "error_cwt": -47.63
     }
   ],
   "note": "Metrics pair each realized mt_weekly steer wtd-avg with the HC quarterly forecast mid in effect that week. Driver regression (calf price ~ Choice-Select / feeder-corn / PTI / slaughter) is the next stage once a signifier time-series is logged. Treat metrics with n < 8 as indicative."
