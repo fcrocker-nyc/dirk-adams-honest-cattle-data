@@ -1,6 +1,134 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "weeks": [
+    {
+      "as_of": "2026-12-07",
+      "source_url": "https://honestcattle.net/2026/12/07/2026-12-07-honest-cattle-weekly-market-forecast/",
+      "source_title": "2026-12-07 Honest Cattle® Weekly Market Forecast",
+      "class_note": "550–599 and 600–649 lb Montana-origin steers / heifers, FOB auction",
+      "quarters": [
+        {
+          "label": "Q4 2026",
+          "status": "HELD",
+          "bands": {
+            "550_599": {
+              "steer": {
+                "low": 451.0,
+                "high": 485.0,
+                "mid": 468.0
+              },
+              "heifer": {
+                "low": 406.0,
+                "high": 440.0,
+                "mid": 423.0
+              }
+            },
+            "600_649": {
+              "steer": {
+                "low": 428.0,
+                "high": 462.0,
+                "mid": 445.0
+              },
+              "heifer": {
+                "low": 388.0,
+                "high": 422.0,
+                "mid": 405.0
+              }
+            }
+          },
+          "steer": {
+            "low": 428.0,
+            "high": 485.0,
+            "mid": 456
+          },
+          "heifer": {
+            "low": 388.0,
+            "high": 440.0,
+            "mid": 414
+          }
+        },
+        {
+          "label": "Q1 2027",
+          "status": "ADJUSTED DOWN",
+          "bands": {
+            "550_599": {
+              "steer": {
+                "low": 435.0,
+                "high": 469.0,
+                "mid": 452.0
+              },
+              "heifer": {
+                "low": 385.0,
+                "high": 419.0,
+                "mid": 402.0
+              }
+            },
+            "600_649": {
+              "steer": {
+                "low": 408.0,
+                "high": 442.0,
+                "mid": 425.0
+              },
+              "heifer": {
+                "low": 362.0,
+                "high": 396.0,
+                "mid": 379.0
+              }
+            }
+          },
+          "steer": {
+            "low": 408.0,
+            "high": 469.0,
+            "mid": 438
+          },
+          "heifer": {
+            "low": 362.0,
+            "high": 419.0,
+            "mid": 390
+          }
+        },
+        {
+          "label": "Q2 2027",
+          "status": "ADJUSTED DOWN",
+          "bands": {
+            "550_599": {
+              "steer": {
+                "low": 425.0,
+                "high": 459.0,
+                "mid": 442.0
+              },
+              "heifer": {
+                "low": 385.0,
+                "high": 419.0,
+                "mid": 402.0
+              }
+            },
+            "600_649": {
+              "steer": {
+                "low": 397.0,
+                "high": 431.0,
+                "mid": 414.0
+              },
+              "heifer": {
+                "low": 361.0,
+                "high": 395.0,
+                "mid": 378.0
+              }
+            }
+          },
+          "steer": {
+            "low": 397.0,
+            "high": 459.0,
+            "mid": 428
+          },
+          "heifer": {
+            "low": 361.0,
+            "high": 419.0,
+            "mid": 390
+          }
+        }
+      ]
+    },
     {
       "as_of": "2026-11-30",
       "source_url": "https://honestcattle.net/2026/11/30/2026-11-30-honest-cattle-weekly-market-forecast/",
@@ -381,134 +509,6 @@
             "low": 371.0,
             "high": 429.0,
             "mid": 400
-          }
-        }
-      ]
-    },
-    {
-      "as_of": "2026-11-09",
-      "source_url": "https://honestcattle.net/2026/11/09/2026-11-09-honest-cattle-weekly-market-forecast/",
-      "source_title": "2026-11-09 Honest Cattle® Weekly Market Forecast",
-      "class_note": "550–599 and 600–649 lb Montana-origin steers / heifers, FOB auction",
-      "quarters": [
-        {
-          "label": "Q4 2026",
-          "status": "ADJUSTED DOWN",
-          "bands": {
-            "550_599": {
-              "steer": {
-                "low": 451.0,
-                "high": 485.0,
-                "mid": 468.0
-              },
-              "heifer": {
-                "low": 393.0,
-                "high": 427.0,
-                "mid": 410.0
-              }
-            },
-            "600_649": {
-              "steer": {
-                "low": 428.0,
-                "high": 462.0,
-                "mid": 445.0
-              },
-              "heifer": {
-                "low": 375.0,
-                "high": 409.0,
-                "mid": 392.0
-              }
-            }
-          },
-          "steer": {
-            "low": 428.0,
-            "high": 485.0,
-            "mid": 456
-          },
-          "heifer": {
-            "low": 375.0,
-            "high": 427.0,
-            "mid": 401
-          }
-        },
-        {
-          "label": "Q1 2027",
-          "status": "ADJUSTED DOWN",
-          "bands": {
-            "550_599": {
-              "steer": {
-                "low": 421.0,
-                "high": 455.0,
-                "mid": 438.0
-              },
-              "heifer": {
-                "low": 371.0,
-                "high": 405.0,
-                "mid": 388.0
-              }
-            },
-            "600_649": {
-              "steer": {
-                "low": 395.0,
-                "high": 429.0,
-                "mid": 412.0
-              },
-              "heifer": {
-                "low": 349.0,
-                "high": 383.0,
-                "mid": 366.0
-              }
-            }
-          },
-          "steer": {
-            "low": 395.0,
-            "high": 455.0,
-            "mid": 425
-          },
-          "heifer": {
-            "low": 349.0,
-            "high": 405.0,
-            "mid": 377
-          }
-        },
-        {
-          "label": "Q2 2027",
-          "status": "ADJUSTED DOWN",
-          "bands": {
-            "550_599": {
-              "steer": {
-                "low": 410.0,
-                "high": 444.0,
-                "mid": 427.0
-              },
-              "heifer": {
-                "low": 370.0,
-                "high": 404.0,
-                "mid": 387.0
-              }
-            },
-            "600_649": {
-              "steer": {
-                "low": 384.0,
-                "high": 418.0,
-                "mid": 401.0
-              },
-              "heifer": {
-                "low": 348.0,
-                "high": 382.0,
-                "mid": 365.0
-              }
-            }
-          },
-          "steer": {
-            "low": 384.0,
-            "high": 444.0,
-            "mid": 414
-          },
-          "heifer": {
-            "low": 348.0,
-            "high": 404.0,
-            "mid": 376
           }
         }
       ]
