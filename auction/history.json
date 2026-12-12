@@ -26297,27 +26297,266 @@
     "entry_count": 128
   },
   {
+    "source_key": "pays",
+    "auction": "Public Auction Yards",
+    "report_id": "AMS_1776",
+    "sale_day": "Friday",
+    "channel": "auction",
+    "sale_date": "2026-12-11",
+    "total_receipts": 1111,
+    "breakdown": {
+      "feeder": {
+        "head": 753,
+        "pct": 67.8
+      },
+      "slaughter": {
+        "head": 267,
+        "pct": 24.0
+      },
+      "replacement": {
+        "head": 91,
+        "pct": 8.2
+      }
+    },
+    "narrative": "Special Note: ***This is the last Friday feeder special of the fall. Please check Public Auction Yards website for the updated schedule going forward. *** Compared to last sale (11/20/26). There were no Friday sales here over the last 2 weeks due to Thanksgiving and the Blue ribbon sale. All comparisons are to two weeks ago. Feeder steers were too lightly tested to develop an accurate market trend, however lower to sharply lower undertones were noticed. Heifers were also too lightly tested to develop an accurate market trend, however lower to sharply lower undertones were noticed. CME positions have fallen off sharply since last sale and buyers have adjusted prices accordingly to try to make cattle hedgeable. Cattle were mixed for weaning status this sale but most calves were weaned for 45 days or longer. Demand was mostly light to moderate for light offerings. Buyers pushed to fill loads from yesterdays sale and quickly exited the market. Most buyers did not start fresh loads as offerings were mostly light today. Market activity was mostly moderate, with a small buyer pool noticed. Weigh up cows sold on moderate demand for light offerings. Feeding cows sold mostly 6.00-10.00 higher than the last reported sale. Cow supplies have tightened over the last few weeks and buyers continue to show strong demand for feeding cows. Slaughter cows sold with higher undertones in a very narrow comparison. Most cow offerings were purchased to feed in some capacity this sale leaving mostly very poor or low yielding cows for slaughter buyers to purchase. Slaughter bulls were too lightly tested to develop an accurate market trend. Young age cows were also too lightly tested to develop an accurate market trend, however lower to sharply lower undertones were noticed. Quality was mostly plain this sale. Supply included: 68% Feeder Cattle (45% Steers, 53% Heifers, 2% Bulls); 24% Slaughter Cattle (94% Cows, 6% Bulls); 8% Replacement Cattle (75% Stock Cows, 16% Bred Cows, 2% Bred Heifers, 7% Open Heifers). Feeder cattle supply over 600 lbs was 37%.",
+    "summary": {
+      "steers": {
+        "under_400": {
+          "head": 4,
+          "wtd_avg_price": 633.75,
+          "price_low": 585.0,
+          "price_high": 690.0,
+          "thin": true
+        },
+        "400_499": {
+          "head": 38,
+          "wtd_avg_price": 461.41,
+          "price_low": 445.0,
+          "price_high": 550.0,
+          "thin": true
+        },
+        "500_549": {
+          "head": 18,
+          "wtd_avg_price": 414.75,
+          "price_low": 400.0,
+          "price_high": 455.0,
+          "thin": true
+        },
+        "550_599": {
+          "head": 41,
+          "wtd_avg_price": 375.87,
+          "price_low": 365.0,
+          "price_high": 400.0,
+          "thin": true
+        },
+        "600_649": {
+          "head": 37,
+          "wtd_avg_price": 363.65,
+          "price_low": 353.0,
+          "price_high": 385.0,
+          "thin": true
+        },
+        "650_699": {
+          "head": 19,
+          "wtd_avg_price": 351.42,
+          "price_low": 349.0,
+          "price_high": 355.0,
+          "thin": true
+        },
+        "700_749": {
+          "head": 7,
+          "wtd_avg_price": 335.08,
+          "price_low": 330.0,
+          "price_high": 339.0,
+          "thin": true
+        },
+        "750_799": {
+          "head": 27,
+          "wtd_avg_price": 311.25,
+          "price_low": 304.0,
+          "price_high": 327.0,
+          "thin": true
+        },
+        "800_899": {
+          "head": 10,
+          "wtd_avg_price": 303.0,
+          "price_low": 303.0,
+          "price_high": 303.0,
+          "thin": true
+        },
+        "550_649_combined": {
+          "head": 78,
+          "wtd_avg_price": 370.07,
+          "price_low": 353.0,
+          "price_high": 400.0,
+          "thin": false
+        },
+        "650_749": {
+          "head": 26,
+          "wtd_avg_price": 347.02,
+          "price_low": 330.0,
+          "price_high": 355.0,
+          "thin": true
+        },
+        "750_849": {
+          "head": 37,
+          "wtd_avg_price": 309.02,
+          "price_low": 303.0,
+          "price_high": 327.0,
+          "thin": true
+        }
+      },
+      "heifers": {
+        "under_400": {
+          "head": 8,
+          "wtd_avg_price": 515.0,
+          "price_low": 470.0,
+          "price_high": 560.0,
+          "thin": true
+        },
+        "400_499": {
+          "head": 50,
+          "wtd_avg_price": 387.64,
+          "price_low": 370.0,
+          "price_high": 435.0,
+          "thin": false
+        },
+        "500_549": {
+          "head": 42,
+          "wtd_avg_price": 358.82,
+          "price_low": 335.0,
+          "price_high": 377.5,
+          "thin": true
+        },
+        "550_599": {
+          "head": 68,
+          "wtd_avg_price": 339.78,
+          "price_low": 317.5,
+          "price_high": 347.5,
+          "thin": false
+        },
+        "600_649": {
+          "head": 53,
+          "wtd_avg_price": 331.77,
+          "price_low": 297.0,
+          "price_high": 341.0,
+          "thin": false
+        },
+        "650_699": {
+          "head": 18,
+          "wtd_avg_price": 303.43,
+          "price_low": 290.0,
+          "price_high": 315.0,
+          "thin": true
+        },
+        "700_749": {
+          "head": 8,
+          "wtd_avg_price": 305.75,
+          "price_low": 290.0,
+          "price_high": 311.0,
+          "thin": true
+        },
+        "750_799": {
+          "head": 33,
+          "wtd_avg_price": 294.0,
+          "price_low": 294.0,
+          "price_high": 294.0,
+          "thin": true
+        },
+        "550_649_combined": {
+          "head": 121,
+          "wtd_avg_price": 336.27,
+          "price_low": 297.0,
+          "price_high": 347.5,
+          "thin": false
+        },
+        "650_749": {
+          "head": 26,
+          "wtd_avg_price": 304.14,
+          "price_low": 290.0,
+          "price_high": 315.0,
+          "thin": true
+        },
+        "750_849": {
+          "head": 33,
+          "wtd_avg_price": 294.0,
+          "price_low": 294.0,
+          "price_high": 294.0,
+          "thin": true
+        }
+      },
+      "cull_cows": {
+        "breaker_75_80": {
+          "head": 8,
+          "wtd_avg_price": 113.54,
+          "price_low": 111.0,
+          "price_high": 122.5,
+          "thin": true
+        },
+        "boner_80_85": {
+          "head": 52,
+          "wtd_avg_price": 126.21,
+          "price_low": 101.0,
+          "price_high": 140.0,
+          "thin": false
+        },
+        "lean_85_90": {
+          "head": 147,
+          "wtd_avg_price": 101.4,
+          "price_low": 65.0,
+          "price_high": 142.5,
+          "thin": false
+        },
+        "all": {
+          "head": 207,
+          "wtd_avg_price": 108.1,
+          "price_low": 65.0,
+          "price_high": 142.5,
+          "thin": false
+        }
+      },
+      "bulls": {
+        "slaughter": {
+          "head": 14,
+          "wtd_avg_price": 157.77,
+          "price_low": 130.0,
+          "price_high": 181.0,
+          "thin": true
+        },
+        "feeder": {
+          "head": 13,
+          "wtd_avg_price": 336.16,
+          "price_low": 260.0,
+          "price_high": 460.0,
+          "thin": true
+        }
+      }
+    },
+    "parsed_at": "2026-12-12T04:59:40.800498Z",
+    "entry_count": 72
+  },
+  {
     "source_key": "mt_composite",
     "auction": "Montana statewide composite (USDA per-barn reports)",
-    "report_id": "AMS_1775+AMS_1773+AMS_1777",
+    "report_id": "AMS_1775+AMS_1773+AMS_1777+AMS_1776",
     "sale_day": "Saturday",
     "channel": "auction",
     "period_start": "12/6/2026",
     "period_end": "12/12/2026",
     "sale_date": "2026-12-12",
-    "total_receipts": 5956,
+    "total_receipts": 7067,
     "breakdown": {
       "feeder": {
-        "head": 3838,
-        "pct": 64.4
+        "head": 4591,
+        "pct": 65.0
       },
       "slaughter": {
-        "head": 1370,
-        "pct": 23.0
+        "head": 1637,
+        "pct": 23.2
       },
       "replacement": {
-        "head": 748,
-        "pct": 12.6
+        "head": 839,
+        "pct": 11.9
       }
     },
     "components": [
@@ -26341,71 +26580,78 @@
         "auction": "Billings Livestock Commission",
         "sale_date": "2026-12-10",
         "total_receipts": 2800
+      },
+      {
+        "key": "pays",
+        "report_id": "AMS_1776",
+        "auction": "Public Auction Yards",
+        "sale_date": "2026-12-11",
+        "total_receipts": 1111
       }
     ],
     "note": "Built from the USDA per-barn reports for this week, which AMS_1778 sums. Preliminary until AMS_1778 posts the Monday after the week; see usda_check.",
     "summary": {
       "steers": {
         "under_400": {
-          "head": 96,
-          "wtd_avg_price": 604.99,
+          "head": 100,
+          "wtd_avg_price": 606.14,
           "price_low": 532.5,
           "price_high": 710.0,
           "thin": false
         },
         "400_499": {
-          "head": 302,
-          "wtd_avg_price": 500.45,
+          "head": 340,
+          "wtd_avg_price": 496.09,
           "price_low": 405.0,
-          "price_high": 547.5,
+          "price_high": 550.0,
           "thin": false
         },
         "550_599": {
-          "head": 274,
-          "wtd_avg_price": 402.99,
+          "head": 315,
+          "wtd_avg_price": 399.46,
           "price_low": 355.0,
           "price_high": 415.25,
           "thin": false
         },
         "600_649": {
-          "head": 293,
-          "wtd_avg_price": 383.84,
+          "head": 330,
+          "wtd_avg_price": 381.58,
           "price_low": 335.0,
           "price_high": 404.0,
           "thin": false
         },
         "500_549": {
-          "head": 184,
-          "wtd_avg_price": 440.36,
+          "head": 202,
+          "wtd_avg_price": 438.07,
           "price_low": 370.0,
           "price_high": 475.0,
           "thin": false
         },
         "650_699": {
-          "head": 239,
-          "wtd_avg_price": 369.02,
+          "head": 258,
+          "wtd_avg_price": 367.72,
           "price_low": 325.0,
           "price_high": 380.0,
           "thin": false
         },
         "700_749": {
-          "head": 168,
-          "wtd_avg_price": 348.57,
+          "head": 175,
+          "wtd_avg_price": 348.03,
           "price_low": 320.0,
           "price_high": 364.0,
           "thin": false
         },
         "750_799": {
-          "head": 38,
-          "wtd_avg_price": 327.27,
-          "price_low": 321.0,
+          "head": 65,
+          "wtd_avg_price": 320.61,
+          "price_low": 304.0,
           "price_high": 333.0,
-          "thin": true
+          "thin": false
         },
         "800_899": {
-          "head": 32,
-          "wtd_avg_price": 319.33,
-          "price_low": 305.0,
+          "head": 42,
+          "wtd_avg_price": 315.44,
+          "price_low": 303.0,
           "price_high": 325.0,
           "thin": true
         },
@@ -26417,81 +26663,81 @@
           "thin": true
         },
         "550_649_combined": {
-          "head": 567,
-          "wtd_avg_price": 393.09,
+          "head": 645,
+          "wtd_avg_price": 390.31,
           "price_low": 335.0,
           "price_high": 415.25,
           "thin": false
         },
         "650_749": {
-          "head": 407,
-          "wtd_avg_price": 360.57,
+          "head": 433,
+          "wtd_avg_price": 359.76,
           "price_low": 320.0,
           "price_high": 380.0,
           "thin": false
         },
         "750_849": {
-          "head": 70,
-          "wtd_avg_price": 323.64,
-          "price_low": 305.0,
+          "head": 107,
+          "wtd_avg_price": 318.58,
+          "price_low": 303.0,
           "price_high": 333.0,
           "thin": false
         }
       },
       "heifers": {
         "under_400": {
-          "head": 52,
-          "wtd_avg_price": 468.68,
+          "head": 60,
+          "wtd_avg_price": 474.86,
           "price_low": 345.0,
-          "price_high": 530.0,
+          "price_high": 560.0,
           "thin": false
         },
         "400_499": {
-          "head": 226,
-          "wtd_avg_price": 424.91,
+          "head": 276,
+          "wtd_avg_price": 418.16,
           "price_low": 350.0,
           "price_high": 484.0,
           "thin": false
         },
         "500_549": {
-          "head": 205,
-          "wtd_avg_price": 378.26,
+          "head": 247,
+          "wtd_avg_price": 374.95,
           "price_low": 335.0,
           "price_high": 419.0,
           "thin": false
         },
         "550_599": {
-          "head": 338,
-          "wtd_avg_price": 352.73,
+          "head": 406,
+          "wtd_avg_price": 350.57,
           "price_low": 307.5,
           "price_high": 378.0,
           "thin": false
         },
         "600_649": {
-          "head": 194,
-          "wtd_avg_price": 337.37,
-          "price_low": 315.0,
+          "head": 247,
+          "wtd_avg_price": 336.17,
+          "price_low": 297.0,
           "price_high": 350.0,
           "thin": false
         },
         "650_699": {
-          "head": 76,
-          "wtd_avg_price": 317.1,
-          "price_low": 305.0,
+          "head": 94,
+          "wtd_avg_price": 314.48,
+          "price_low": 290.0,
           "price_high": 325.0,
           "thin": false
         },
         "700_749": {
-          "head": 54,
-          "wtd_avg_price": 318.24,
+          "head": 62,
+          "wtd_avg_price": 316.63,
           "price_low": 290.0,
           "price_high": 321.0,
           "thin": false
         },
         "750_799": {
-          "head": 3,
-          "wtd_avg_price": 303.0,
-          "price_low": 303.0,
+          "head": 36,
+          "wtd_avg_price": 294.75,
+          "price_low": 294.0,
           "price_high": 303.0,
           "thin": true
         },
@@ -26510,52 +26756,52 @@
           "thin": false
         },
         "550_649_combined": {
-          "head": 532,
-          "wtd_avg_price": 347.13,
-          "price_low": 307.5,
+          "head": 653,
+          "wtd_avg_price": 345.12,
+          "price_low": 297.0,
           "price_high": 378.0,
           "thin": false
         },
         "650_749": {
-          "head": 130,
-          "wtd_avg_price": 317.58,
+          "head": 156,
+          "wtd_avg_price": 315.34,
           "price_low": 290.0,
           "price_high": 325.0,
           "thin": false
         },
         "750_849": {
-          "head": 8,
-          "wtd_avg_price": 302.38,
-          "price_low": 295.0,
+          "head": 41,
+          "wtd_avg_price": 295.63,
+          "price_low": 294.0,
           "price_high": 312.5,
           "thin": true
         }
       },
       "cull_cows": {
         "breaker_75_80": {
-          "head": 69,
-          "wtd_avg_price": 127.59,
+          "head": 77,
+          "wtd_avg_price": 126.13,
           "price_low": 111.0,
           "price_high": 145.0,
           "thin": false
         },
         "boner_80_85": {
-          "head": 604,
-          "wtd_avg_price": 132.2,
+          "head": 656,
+          "wtd_avg_price": 131.73,
           "price_low": 85.0,
           "price_high": 155.0,
           "thin": false
         },
         "lean_85_90": {
-          "head": 348,
-          "wtd_avg_price": 115.24,
+          "head": 495,
+          "wtd_avg_price": 111.13,
           "price_low": 60.0,
           "price_high": 148.0,
           "thin": false
         },
         "all": {
-          "head": 1021,
-          "wtd_avg_price": 126.11,
+          "head": 1228,
+          "wtd_avg_price": 123.08,
           "price_low": 60.0,
           "price_high": 155.0,
           "thin": false
@@ -26563,22 +26809,22 @@
       },
       "bulls": {
         "slaughter": {
-          "head": 110,
-          "wtd_avg_price": 168.03,
-          "price_low": 135.0,
+          "head": 124,
+          "wtd_avg_price": 166.87,
+          "price_low": 130.0,
           "price_high": 185.0,
           "thin": false
         },
         "feeder": {
-          "head": 83,
-          "wtd_avg_price": 334.74,
+          "head": 96,
+          "wtd_avg_price": 334.94,
           "price_low": 255.0,
           "price_high": 530.0,
           "thin": false
         }
       }
     },
-    "entry_count": 254,
-    "parsed_at": "2026-12-11T05:10:40.773914Z"
+    "entry_count": 326,
+    "parsed_at": "2026-12-12T04:59:42.777422Z"
   }
 ]
