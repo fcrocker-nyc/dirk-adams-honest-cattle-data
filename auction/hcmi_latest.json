@@ -54,11 +54,11 @@
         "legs": {
           "feeder_gf": {
             "contract": "GFF27",
-            "settle": 324.8
+            "settle": 324.5
           },
           "live_le": {
             "contract": "LEG27",
-            "settle": 221.88
+            "settle": 221.8
           },
           "mt_steer": {
             "source": "carry",
@@ -76,11 +76,11 @@
         "legs": {
           "feeder_gf": {
             "contract": "GFH27",
-            "settle": 320.5
+            "settle": 320.25
           },
           "live_le": {
             "contract": "LEG27",
-            "settle": 221.88
+            "settle": 221.8
           },
           "mt_steer": {
             "source": "carry",
@@ -98,11 +98,11 @@
         "legs": {
           "feeder_gf": {
             "contract": "GFH27",
-            "settle": 320.5
+            "settle": 320.25
           },
           "live_le": {
             "contract": "LEJ27",
-            "settle": 224.62
+            "settle": 224.55
           },
           "mt_steer": {
             "source": "carry",
@@ -116,15 +116,15 @@
       },
       {
         "month": "2027-04",
-        "hcmi_fwd": 124.6,
+        "hcmi_fwd": 124.5,
         "legs": {
           "feeder_gf": {
             "contract": "GFJ27",
-            "settle": 319.17
+            "settle": 318.62
           },
           "live_le": {
             "contract": "LEJ27",
-            "settle": 224.62
+            "settle": 224.55
           },
           "mt_steer": {
             "source": "carry",
@@ -142,11 +142,11 @@
         "legs": {
           "feeder_gf": {
             "contract": "GFK27",
-            "settle": 317.4
+            "settle": 317.15
           },
           "live_le": {
             "contract": "LEM27",
-            "settle": 219.4
+            "settle": 219.35
           },
           "mt_steer": {
             "source": "carry",
@@ -164,11 +164,11 @@
         "legs": {
           "feeder_gf": {
             "contract": "GFQ27",
-            "settle": 318.42
+            "settle": 318.27
           },
           "live_le": {
             "contract": "LEM27",
-            "settle": 219.4
+            "settle": 219.35
           },
           "mt_steer": {
             "source": "carry",
