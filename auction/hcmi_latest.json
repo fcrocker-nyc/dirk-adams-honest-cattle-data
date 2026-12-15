@@ -50,15 +50,15 @@
     "months": [
       {
         "month": "2027-01",
-        "hcmi_fwd": 124.5,
+        "hcmi_fwd": 124.2,
         "legs": {
           "feeder_gf": {
             "contract": "GFF27",
-            "settle": 321.73
+            "settle": 320.83
           },
           "live_le": {
             "contract": "LEG27",
-            "settle": 220.85
+            "settle": 220.18
           },
           "mt_steer": {
             "source": "carry",
@@ -72,15 +72,15 @@
       },
       {
         "month": "2027-02",
-        "hcmi_fwd": 123.7,
+        "hcmi_fwd": 123.5,
         "legs": {
           "feeder_gf": {
             "contract": "GFH27",
-            "settle": 317.33
+            "settle": 316.38
           },
           "live_le": {
             "contract": "LEG27",
-            "settle": 220.85
+            "settle": 220.18
           },
           "mt_steer": {
             "source": "carry",
@@ -94,15 +94,15 @@
       },
       {
         "month": "2027-03",
-        "hcmi_fwd": 124.1,
+        "hcmi_fwd": 123.8,
         "legs": {
           "feeder_gf": {
             "contract": "GFH27",
-            "settle": 317.33
+            "settle": 316.38
           },
           "live_le": {
             "contract": "LEJ27",
-            "settle": 223.25
+            "settle": 222.6
           },
           "mt_steer": {
             "source": "carry",
@@ -116,15 +116,15 @@
       },
       {
         "month": "2027-04",
-        "hcmi_fwd": 123.9,
+        "hcmi_fwd": 123.6,
         "legs": {
           "feeder_gf": {
             "contract": "GFJ27",
-            "settle": 316.1
+            "settle": 315.05
           },
           "live_le": {
             "contract": "LEJ27",
-            "settle": 223.25
+            "settle": 222.6
           },
           "mt_steer": {
             "source": "carry",
@@ -138,15 +138,15 @@
       },
       {
         "month": "2027-05",
-        "hcmi_fwd": 122.6,
+        "hcmi_fwd": 122.5,
         "legs": {
           "feeder_gf": {
             "contract": "GFK27",
-            "settle": 313.0
+            "settle": 313.15
           },
           "live_le": {
             "contract": "LEM27",
-            "settle": 218.0
+            "settle": 217.43
           },
           "mt_steer": {
             "source": "carry",
@@ -160,15 +160,15 @@
       },
       {
         "month": "2027-06",
-        "hcmi_fwd": 123.0,
+        "hcmi_fwd": 122.8,
         "legs": {
           "feeder_gf": {
             "contract": "GFQ27",
-            "settle": 315.38
+            "settle": 314.65
           },
           "live_le": {
             "contract": "LEM27",
-            "settle": 218.0
+            "settle": 217.43
           },
           "mt_steer": {
             "source": "carry",
