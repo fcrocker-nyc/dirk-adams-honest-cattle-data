@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16",
-  "generated_utc": "2026-12-16T22:59:14Z",
+  "updated": "2026-12-19",
+  "generated_utc": "2026-12-19T19:41:25Z",
   "method_url": "https://honestcattle.net/measuring-montana-moisture/",
   "source": "NOAA Climate Prediction Center outlook odds applied to the county's 1991-2020 precipitation record (NOAA NCEI nClimDiv). A tilt in the odds, not a promise; confidence fades with distance.",
   "note": "Inches are county-wide averages that include mountain ground, so valley and bench ranches usually receive less. Percent of normal carries over better than the inches.",
@@ -704,19 +704,19 @@
         {
           "horizon": "1 month",
           "months": 1,
-          "window": "December 2026",
-          "normal_in": 0.34,
-          "expected_in": 0.29,
-          "pct_of_normal": 84,
-          "lean": "Leans dry",
+          "window": "November 2026",
+          "normal_in": 0.4,
+          "expected_in": 0.42,
+          "pct_of_normal": 105,
+          "lean": "Slight wet lean",
           "confidence": "Moderate"
         },
         {
           "horizon": "3 months",
           "months": 3,
-          "window": "Dec 2026–Feb 2027",
-          "normal_in": 1.02,
-          "expected_in": 0.99,
+          "window": "Nov 2026–Jan 2027",
+          "normal_in": 1.08,
+          "expected_in": 1.04,
           "pct_of_normal": 97,
           "lean": "Slight dry lean",
           "confidence": "Low to moderate"
@@ -724,30 +724,30 @@
         {
           "horizon": "6 months",
           "months": 6,
-          "window": "Dec 2026–May 2027",
-          "normal_in": 5.52,
-          "expected_in": 5.37,
-          "pct_of_normal": 97,
-          "lean": "Slight dry lean",
+          "window": "Nov 2026–Apr 2027",
+          "normal_in": 3.3,
+          "expected_in": 3.26,
+          "pct_of_normal": 99,
+          "lean": "No clear signal",
           "confidence": "Low"
         },
         {
           "horizon": "12 months",
           "months": 12,
-          "window": "Dec 2026–Nov 2027",
+          "window": "Nov 2026–Oct 2027",
           "normal_in": 14.4,
-          "expected_in": 14.11,
-          "pct_of_normal": 98,
-          "lean": "Slight dry lean",
+          "expected_in": 14.2,
+          "pct_of_normal": 99,
+          "lean": "No clear signal",
           "confidence": "Very low"
         }
       ],
-      "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_seasonal": "Oct 15, 2026",
+      "issued_monthly": "Oct 31, 2026",
       "odds_1_month": {
-        "drier": 45,
-        "near": 33,
-        "wetter": 22
+        "drier": 30,
+        "near": 34,
+        "wetter": 36
       },
       "odds_3_month": {
         "drier": 36,
@@ -763,7 +763,7 @@
         "near": 34,
         "wetter": 30
       },
-      "temperature_note": "December 2026 leans warmer than normal (55% chance of a warmer-than-normal month); Dec 2026–Feb 2027 leans warmer than normal (45% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
+      "temperature_note": "November 2026 leans warmer than normal (65% chance of a warmer-than-normal month); Nov 2026–Jan 2027 leans warmer than normal (45% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
     },
     "deer_lodge": {
       "county": "deer_lodge",
@@ -775,8 +775,8 @@
           "months": 1,
           "window": "December 2026",
           "normal_in": 1.67,
-          "expected_in": 1.67,
-          "pct_of_normal": 100,
+          "expected_in": 1.65,
+          "pct_of_normal": 99,
           "lean": "No clear signal",
           "confidence": "Moderate"
         },
@@ -812,11 +812,11 @@
         }
       ],
       "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_monthly": "Nov 19, 2026",
       "odds_1_month": {
-        "drier": 33,
+        "drier": 34,
         "near": 34,
-        "wetter": 33
+        "wetter": 32
       },
       "odds_3_month": {
         "drier": 45,
@@ -844,8 +844,8 @@
           "months": 1,
           "window": "December 2026",
           "normal_in": 0.38,
-          "expected_in": 0.31,
-          "pct_of_normal": 82,
+          "expected_in": 0.32,
+          "pct_of_normal": 83,
           "lean": "Leans dry",
           "confidence": "Moderate"
         },
@@ -881,10 +881,10 @@
         }
       ],
       "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_monthly": "Nov 19, 2026",
       "odds_1_month": {
-        "drier": 45,
-        "near": 33,
+        "drier": 44,
+        "near": 34,
         "wetter": 22
       },
       "odds_3_month": {
@@ -901,7 +901,7 @@
         "near": 34,
         "wetter": 30
       },
-      "temperature_note": "December 2026 leans warmer than normal (55% chance of a warmer-than-normal month); Dec 2026–Feb 2027 leans warmer than normal (45% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
+      "temperature_note": "December 2026 leans warmer than normal (45% chance of a warmer-than-normal month); Dec 2026–Feb 2027 leans warmer than normal (45% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
     },
     "fergus": {
       "county": "fergus",
@@ -911,50 +911,50 @@
         {
           "horizon": "1 month",
           "months": 1,
-          "window": "December 2026",
-          "normal_in": 0.59,
-          "expected_in": 0.55,
-          "pct_of_normal": 93,
-          "lean": "Leans dry",
+          "window": "November 2026",
+          "normal_in": 0.7,
+          "expected_in": 0.67,
+          "pct_of_normal": 96,
+          "lean": "Slight dry lean",
           "confidence": "Moderate"
         },
         {
           "horizon": "3 months",
           "months": 3,
-          "window": "Dec 2026–Feb 2027",
-          "normal_in": 1.74,
-          "expected_in": 1.6,
-          "pct_of_normal": 92,
+          "window": "Nov 2026–Jan 2027",
+          "normal_in": 1.9,
+          "expected_in": 1.73,
+          "pct_of_normal": 91,
           "lean": "Leans dry",
           "confidence": "Low to moderate"
         },
         {
           "horizon": "6 months",
           "months": 6,
-          "window": "Dec 2026–May 2027",
-          "normal_in": 7.27,
-          "expected_in": 7.02,
-          "pct_of_normal": 97,
+          "window": "Nov 2026–Apr 2027",
+          "normal_in": 5.02,
+          "expected_in": 4.79,
+          "pct_of_normal": 95,
           "lean": "Slight dry lean",
           "confidence": "Low"
         },
         {
           "horizon": "12 months",
           "months": 12,
-          "window": "Dec 2026–Nov 2027",
+          "window": "Nov 2026–Oct 2027",
           "normal_in": 17.01,
-          "expected_in": 16.13,
+          "expected_in": 16.2,
           "pct_of_normal": 95,
           "lean": "Slight dry lean",
           "confidence": "Very low"
         }
       ],
-      "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_seasonal": "Oct 15, 2026",
+      "issued_monthly": "Oct 31, 2026",
       "odds_1_month": {
-        "drier": 39,
-        "near": 33,
-        "wetter": 28
+        "drier": 36,
+        "near": 34,
+        "wetter": 30
       },
       "odds_3_month": {
         "drier": 45,
@@ -970,7 +970,7 @@
         "near": 33,
         "wetter": 22
       },
-      "temperature_note": "December 2026 leans warmer than normal (45% chance of a warmer-than-normal month); Dec 2026–Feb 2027 leans warmer than normal (45% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
+      "temperature_note": "November 2026 leans warmer than normal (55% chance of a warmer-than-normal month); Nov 2026–Jan 2027 leans warmer than normal (45% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
     },
     "flathead": {
       "county": "flathead",
@@ -980,29 +980,29 @@
         {
           "horizon": "1 month",
           "months": 1,
-          "window": "December 2026",
-          "normal_in": 3.93,
-          "expected_in": 3.93,
-          "pct_of_normal": 100,
-          "lean": "No clear signal",
+          "window": "November 2026",
+          "normal_in": 3.95,
+          "expected_in": 3.56,
+          "pct_of_normal": 90,
+          "lean": "Leans dry",
           "confidence": "Moderate"
         },
         {
           "horizon": "3 months",
           "months": 3,
-          "window": "Dec 2026–Feb 2027",
-          "normal_in": 11.16,
-          "expected_in": 9.92,
-          "pct_of_normal": 89,
-          "lean": "Leans dry",
+          "window": "Nov 2026–Jan 2027",
+          "normal_in": 11.97,
+          "expected_in": 11.25,
+          "pct_of_normal": 94,
+          "lean": "Slight dry lean",
           "confidence": "Low to moderate"
         },
         {
           "horizon": "6 months",
           "months": 6,
-          "window": "Dec 2026–May 2027",
-          "normal_in": 20.37,
-          "expected_in": 19.13,
+          "window": "Nov 2026–Apr 2027",
+          "normal_in": 21.31,
+          "expected_in": 20.04,
           "pct_of_normal": 94,
           "lean": "Slight dry lean",
           "confidence": "Low"
@@ -1010,25 +1010,25 @@
         {
           "horizon": "12 months",
           "months": 12,
-          "window": "Dec 2026–Nov 2027",
+          "window": "Nov 2026–Oct 2027",
           "normal_in": 35.87,
-          "expected_in": 34.05,
+          "expected_in": 34.0,
           "pct_of_normal": 95,
           "lean": "Slight dry lean",
           "confidence": "Very low"
         }
       ],
-      "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_seasonal": "Oct 15, 2026",
+      "issued_monthly": "Oct 31, 2026",
       "odds_1_month": {
-        "drier": 33,
-        "near": 34,
-        "wetter": 33
+        "drier": 45,
+        "near": 33,
+        "wetter": 22
       },
       "odds_3_month": {
-        "drier": 55,
+        "drier": 45,
         "near": 33,
-        "wetter": 12
+        "wetter": 22
       },
       "spring_growing_season": {
         "window": "Apr–Jun 2027",
@@ -1039,7 +1039,7 @@
         "near": 33,
         "wetter": 22
       },
-      "temperature_note": "December 2026 leans warmer than normal (45% chance of a warmer-than-normal month); Dec 2026–Feb 2027 leans warmer than normal (53% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
+      "temperature_note": "November 2026 leans warmer than normal (55% chance of a warmer-than-normal month); Nov 2026–Jan 2027 leans warmer than normal (55% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
     },
     "gallatin": {
       "county": "gallatin",
@@ -1051,9 +1051,9 @@
           "months": 1,
           "window": "December 2026",
           "normal_in": 1.92,
-          "expected_in": 1.92,
-          "pct_of_normal": 100,
-          "lean": "No clear signal",
+          "expected_in": 1.88,
+          "pct_of_normal": 98,
+          "lean": "Slight dry lean",
           "confidence": "Moderate"
         },
         {
@@ -1088,11 +1088,11 @@
         }
       ],
       "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_monthly": "Nov 19, 2026",
       "odds_1_month": {
-        "drier": 33,
-        "near": 34,
-        "wetter": 33
+        "drier": 36,
+        "near": 33,
+        "wetter": 31
       },
       "odds_3_month": {
         "drier": 42,
@@ -1108,7 +1108,7 @@
         "near": 33,
         "wetter": 22
       },
-      "temperature_note": "December 2026 leans warmer than normal (43% chance of a warmer-than-normal month); Dec 2026–Feb 2027 slight lean warmer than normal (40% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
+      "temperature_note": "December 2026 leans warmer than normal (45% chance of a warmer-than-normal month); Dec 2026–Feb 2027 slight lean warmer than normal (40% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
     },
     "garfield": {
       "county": "garfield",
@@ -1118,29 +1118,29 @@
         {
           "horizon": "1 month",
           "months": 1,
-          "window": "December 2026",
-          "normal_in": 0.4,
-          "expected_in": 0.33,
-          "pct_of_normal": 81,
-          "lean": "Leans dry",
+          "window": "November 2026",
+          "normal_in": 0.48,
+          "expected_in": 0.48,
+          "pct_of_normal": 100,
+          "lean": "No clear signal",
           "confidence": "Moderate"
         },
         {
           "horizon": "3 months",
           "months": 3,
-          "window": "Dec 2026–Feb 2027",
-          "normal_in": 1.19,
-          "expected_in": 1.14,
-          "pct_of_normal": 96,
+          "window": "Nov 2026–Jan 2027",
+          "normal_in": 1.3,
+          "expected_in": 1.24,
+          "pct_of_normal": 95,
           "lean": "Slight dry lean",
           "confidence": "Low to moderate"
         },
         {
           "horizon": "6 months",
           "months": 6,
-          "window": "Dec 2026–May 2027",
-          "normal_in": 5.59,
-          "expected_in": 5.42,
+          "window": "Nov 2026–Apr 2027",
+          "normal_in": 3.55,
+          "expected_in": 3.46,
           "pct_of_normal": 97,
           "lean": "Slight dry lean",
           "confidence": "Low"
@@ -1148,24 +1148,24 @@
         {
           "horizon": "12 months",
           "months": 12,
-          "window": "Dec 2026–Nov 2027",
+          "window": "Nov 2026–Oct 2027",
           "normal_in": 14.15,
-          "expected_in": 13.47,
+          "expected_in": 13.5,
           "pct_of_normal": 95,
           "lean": "Slight dry lean",
           "confidence": "Very low"
         }
       ],
-      "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_seasonal": "Oct 15, 2026",
+      "issued_monthly": "Oct 31, 2026",
       "odds_1_month": {
-        "drier": 45,
-        "near": 33,
-        "wetter": 22
+        "drier": 33,
+        "near": 34,
+        "wetter": 33
       },
       "odds_3_month": {
-        "drier": 37,
-        "near": 34,
+        "drier": 38,
+        "near": 33,
         "wetter": 29
       },
       "spring_growing_season": {
@@ -1177,7 +1177,7 @@
         "near": 34,
         "wetter": 25
       },
-      "temperature_note": "December 2026 leans warmer than normal (53% chance of a warmer-than-normal month); Dec 2026–Feb 2027 leans warmer than normal (45% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
+      "temperature_note": "November 2026 leans warmer than normal (61% chance of a warmer-than-normal month); Nov 2026–Jan 2027 leans warmer than normal (45% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
     },
     "glacier": {
       "county": "glacier",
@@ -1187,55 +1187,55 @@
         {
           "horizon": "1 month",
           "months": 1,
-          "window": "December 2026",
-          "normal_in": 1.81,
-          "expected_in": 1.8,
-          "pct_of_normal": 100,
-          "lean": "No clear signal",
+          "window": "November 2026",
+          "normal_in": 2.02,
+          "expected_in": 1.78,
+          "pct_of_normal": 88,
+          "lean": "Leans dry",
           "confidence": "Moderate"
         },
         {
           "horizon": "3 months",
           "months": 3,
-          "window": "Dec 2026–Feb 2027",
-          "normal_in": 5.38,
-          "expected_in": 4.73,
-          "pct_of_normal": 88,
-          "lean": "Leans dry",
+          "window": "Nov 2026–Jan 2027",
+          "normal_in": 5.7,
+          "expected_in": 5.33,
+          "pct_of_normal": 94,
+          "lean": "Slight dry lean",
           "confidence": "Low to moderate"
         },
         {
           "horizon": "6 months",
           "months": 6,
-          "window": "Dec 2026–May 2027",
-          "normal_in": 12.09,
-          "expected_in": 11.41,
-          "pct_of_normal": 94,
+          "window": "Nov 2026–Apr 2027",
+          "normal_in": 11.47,
+          "expected_in": 10.71,
+          "pct_of_normal": 93,
           "lean": "Slight dry lean",
           "confidence": "Low"
         },
         {
           "horizon": "12 months",
           "months": 12,
-          "window": "Dec 2026–Nov 2027",
+          "window": "Nov 2026–Oct 2027",
           "normal_in": 24.07,
-          "expected_in": 22.67,
+          "expected_in": 22.62,
           "pct_of_normal": 94,
           "lean": "Slight dry lean",
           "confidence": "Very low"
         }
       ],
-      "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_seasonal": "Oct 15, 2026",
+      "issued_monthly": "Oct 31, 2026",
       "odds_1_month": {
-        "drier": 34,
+        "drier": 45,
         "near": 33,
-        "wetter": 33
+        "wetter": 22
       },
       "odds_3_month": {
-        "drier": 55,
+        "drier": 45,
         "near": 33,
-        "wetter": 12
+        "wetter": 22
       },
       "spring_growing_season": {
         "window": "Apr–Jun 2027",
@@ -1246,7 +1246,7 @@
         "near": 33,
         "wetter": 22
       },
-      "temperature_note": "December 2026 leans warmer than normal (45% chance of a warmer-than-normal month); Dec 2026–Feb 2027 leans warmer than normal (54% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
+      "temperature_note": "November 2026 leans warmer than normal (55% chance of a warmer-than-normal month); Nov 2026–Jan 2027 leans warmer than normal (55% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
     },
     "golden_valley": {
       "county": "golden_valley",
@@ -1256,55 +1256,55 @@
         {
           "horizon": "1 month",
           "months": 1,
-          "window": "December 2026",
-          "normal_in": 0.52,
-          "expected_in": 0.5,
-          "pct_of_normal": 96,
+          "window": "November 2026",
+          "normal_in": 0.62,
+          "expected_in": 0.6,
+          "pct_of_normal": 97,
           "lean": "Slight dry lean",
           "confidence": "Moderate"
         },
         {
           "horizon": "3 months",
           "months": 3,
-          "window": "Dec 2026–Feb 2027",
-          "normal_in": 1.46,
-          "expected_in": 1.31,
-          "pct_of_normal": 90,
+          "window": "Nov 2026–Jan 2027",
+          "normal_in": 1.6,
+          "expected_in": 1.45,
+          "pct_of_normal": 91,
           "lean": "Leans dry",
           "confidence": "Low to moderate"
         },
         {
           "horizon": "6 months",
           "months": 6,
-          "window": "Dec 2026–May 2027",
-          "normal_in": 6.59,
-          "expected_in": 6.41,
-          "pct_of_normal": 97,
+          "window": "Nov 2026–Apr 2027",
+          "normal_in": 4.5,
+          "expected_in": 4.29,
+          "pct_of_normal": 95,
           "lean": "Slight dry lean",
           "confidence": "Low"
         },
         {
           "horizon": "12 months",
           "months": 12,
-          "window": "Dec 2026–Nov 2027",
+          "window": "Nov 2026–Oct 2027",
           "normal_in": 15.11,
-          "expected_in": 14.4,
+          "expected_in": 14.36,
           "pct_of_normal": 95,
           "lean": "Slight dry lean",
           "confidence": "Very low"
         }
       ],
-      "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_seasonal": "Oct 15, 2026",
+      "issued_monthly": "Oct 31, 2026",
       "odds_1_month": {
         "drier": 36,
-        "near": 34,
-        "wetter": 30
+        "near": 33,
+        "wetter": 31
       },
       "odds_3_month": {
         "drier": 44,
-        "near": 33,
-        "wetter": 23
+        "near": 34,
+        "wetter": 22
       },
       "spring_growing_season": {
         "window": "Apr–Jun 2027",
@@ -1315,7 +1315,7 @@
         "near": 33,
         "wetter": 22
       },
-      "temperature_note": "December 2026 leans warmer than normal (45% chance of a warmer-than-normal month); Dec 2026–Feb 2027 leans warmer than normal (44% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
+      "temperature_note": "November 2026 leans warmer than normal (55% chance of a warmer-than-normal month); Nov 2026–Jan 2027 leans warmer than normal (43% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
     },
     "granite": {
       "county": "granite",
@@ -1534,9 +1534,9 @@
           "months": 1,
           "window": "December 2026",
           "normal_in": 0.84,
-          "expected_in": 0.81,
-          "pct_of_normal": 97,
-          "lean": "Slight dry lean",
+          "expected_in": 0.74,
+          "pct_of_normal": 88,
+          "lean": "Leans dry",
           "confidence": "Moderate"
         },
         {
@@ -1571,11 +1571,11 @@
         }
       ],
       "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_monthly": "Nov 19, 2026",
       "odds_1_month": {
-        "drier": 36,
-        "near": 34,
-        "wetter": 30
+        "drier": 45,
+        "near": 33,
+        "wetter": 22
       },
       "odds_3_month": {
         "drier": 45,
@@ -2015,55 +2015,55 @@
         {
           "horizon": "1 month",
           "months": 1,
-          "window": "December 2026",
-          "normal_in": 1.23,
-          "expected_in": 1.22,
-          "pct_of_normal": 99,
-          "lean": "No clear signal",
+          "window": "November 2026",
+          "normal_in": 1.29,
+          "expected_in": 1.25,
+          "pct_of_normal": 97,
+          "lean": "Slight dry lean",
           "confidence": "Moderate"
         },
         {
           "horizon": "3 months",
           "months": 3,
-          "window": "Dec 2026–Feb 2027",
-          "normal_in": 3.52,
-          "expected_in": 3.28,
+          "window": "Nov 2026–Jan 2027",
+          "normal_in": 3.73,
+          "expected_in": 3.45,
           "pct_of_normal": 93,
-          "lean": "Slight dry lean",
+          "lean": "Leans dry",
           "confidence": "Low to moderate"
         },
         {
           "horizon": "6 months",
           "months": 6,
-          "window": "Dec 2026–May 2027",
-          "normal_in": 10.14,
-          "expected_in": 9.9,
-          "pct_of_normal": 98,
+          "window": "Nov 2026–Apr 2027",
+          "normal_in": 8.39,
+          "expected_in": 7.96,
+          "pct_of_normal": 95,
           "lean": "Slight dry lean",
           "confidence": "Low"
         },
         {
           "horizon": "12 months",
           "months": 12,
-          "window": "Dec 2026–Nov 2027",
+          "window": "Nov 2026–Oct 2027",
           "normal_in": 20.9,
-          "expected_in": 20.02,
+          "expected_in": 19.97,
           "pct_of_normal": 96,
           "lean": "Slight dry lean",
           "confidence": "Very low"
         }
       ],
-      "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_seasonal": "Oct 15, 2026",
+      "issued_monthly": "Oct 31, 2026",
       "odds_1_month": {
-        "drier": 34,
+        "drier": 36,
         "near": 34,
-        "wetter": 32
+        "wetter": 30
       },
       "odds_3_month": {
-        "drier": 46,
-        "near": 34,
-        "wetter": 20
+        "drier": 45,
+        "near": 33,
+        "wetter": 22
       },
       "spring_growing_season": {
         "window": "Apr–Jun 2027",
@@ -2074,7 +2074,7 @@
         "near": 33,
         "wetter": 22
       },
-      "temperature_note": "December 2026 leans warmer than normal (45% chance of a warmer-than-normal month); Dec 2026–Feb 2027 leans warmer than normal (45% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
+      "temperature_note": "November 2026 leans warmer than normal (55% chance of a warmer-than-normal month); Nov 2026–Jan 2027 leans warmer than normal (45% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
     },
     "mineral": {
       "county": "mineral",
@@ -2636,55 +2636,55 @@
         {
           "horizon": "1 month",
           "months": 1,
-          "window": "December 2026",
-          "normal_in": 2.49,
-          "expected_in": 2.49,
-          "pct_of_normal": 100,
-          "lean": "No clear signal",
+          "window": "November 2026",
+          "normal_in": 2.46,
+          "expected_in": 2.33,
+          "pct_of_normal": 95,
+          "lean": "Slight dry lean",
           "confidence": "Moderate"
         },
         {
           "horizon": "3 months",
           "months": 3,
-          "window": "Dec 2026–Feb 2027",
-          "normal_in": 7.21,
-          "expected_in": 6.3,
-          "pct_of_normal": 87,
+          "window": "Nov 2026–Jan 2027",
+          "normal_in": 7.51,
+          "expected_in": 6.93,
+          "pct_of_normal": 92,
           "lean": "Leans dry",
           "confidence": "Low to moderate"
         },
         {
           "horizon": "6 months",
           "months": 6,
-          "window": "Dec 2026–May 2027",
-          "normal_in": 14.49,
-          "expected_in": 13.58,
-          "pct_of_normal": 94,
-          "lean": "Slight dry lean",
+          "window": "Nov 2026–Apr 2027",
+          "normal_in": 14.17,
+          "expected_in": 13.15,
+          "pct_of_normal": 93,
+          "lean": "Leans dry",
           "confidence": "Low"
         },
         {
           "horizon": "12 months",
           "months": 12,
-          "window": "Dec 2026–Nov 2027",
+          "window": "Nov 2026–Oct 2027",
           "normal_in": 26.07,
-          "expected_in": 24.71,
-          "pct_of_normal": 95,
+          "expected_in": 24.58,
+          "pct_of_normal": 94,
           "lean": "Slight dry lean",
           "confidence": "Very low"
         }
       ],
-      "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_seasonal": "Oct 15, 2026",
+      "issued_monthly": "Oct 31, 2026",
       "odds_1_month": {
-        "drier": 33,
-        "near": 34,
-        "wetter": 33
+        "drier": 39,
+        "near": 33,
+        "wetter": 28
       },
       "odds_3_month": {
-        "drier": 53,
-        "near": 34,
-        "wetter": 13
+        "drier": 45,
+        "near": 33,
+        "wetter": 22
       },
       "spring_growing_season": {
         "window": "Apr–Jun 2027",
@@ -2695,7 +2695,7 @@
         "near": 33,
         "wetter": 22
       },
-      "temperature_note": "December 2026 leans warmer than normal (45% chance of a warmer-than-normal month); Dec 2026–Feb 2027 leans warmer than normal (45% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
+      "temperature_note": "November 2026 leans warmer than normal (55% chance of a warmer-than-normal month); Nov 2026–Jan 2027 leans warmer than normal (45% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
     },
     "prairie": {
       "county": "prairie",
@@ -2882,7 +2882,7 @@
         }
       ],
       "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_monthly": "Nov 19, 2026",
       "odds_1_month": {
         "drier": 45,
         "near": 33,
@@ -2902,7 +2902,7 @@
         "near": 34,
         "wetter": 30
       },
-      "temperature_note": "December 2026 leans warmer than normal (55% chance of a warmer-than-normal month); Dec 2026–Feb 2027 leans warmer than normal (45% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
+      "temperature_note": "December 2026 leans warmer than normal (45% chance of a warmer-than-normal month); Dec 2026–Feb 2027 leans warmer than normal (45% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
     },
     "roosevelt": {
       "county": "roosevelt",
@@ -3052,7 +3052,7 @@
           "months": 1,
           "window": "December 2026",
           "normal_in": 3.86,
-          "expected_in": 3.86,
+          "expected_in": 3.84,
           "pct_of_normal": 100,
           "lean": "No clear signal",
           "confidence": "Moderate"
@@ -3089,10 +3089,10 @@
         }
       ],
       "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_monthly": "Nov 19, 2026",
       "odds_1_month": {
-        "drier": 33,
-        "near": 34,
+        "drier": 34,
+        "near": 33,
         "wetter": 33
       },
       "odds_3_month": {
@@ -3109,7 +3109,7 @@
         "near": 33,
         "wetter": 22
       },
-      "temperature_note": "December 2026 leans warmer than normal (45% chance of a warmer-than-normal month); Dec 2026–Feb 2027 leans warmer than normal (55% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
+      "temperature_note": "December 2026 leans warmer than normal (55% chance of a warmer-than-normal month); Dec 2026–Feb 2027 leans warmer than normal (55% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
     },
     "sheridan": {
       "county": "sheridan",
@@ -3119,50 +3119,50 @@
         {
           "horizon": "1 month",
           "months": 1,
-          "window": "December 2026",
-          "normal_in": 0.48,
-          "expected_in": 0.4,
-          "pct_of_normal": 83,
-          "lean": "Leans dry",
+          "window": "November 2026",
+          "normal_in": 0.51,
+          "expected_in": 0.54,
+          "pct_of_normal": 105,
+          "lean": "Slight wet lean",
           "confidence": "Moderate"
         },
         {
           "horizon": "3 months",
           "months": 3,
-          "window": "Dec 2026–Feb 2027",
-          "normal_in": 1.21,
-          "expected_in": 1.17,
-          "pct_of_normal": 97,
+          "window": "Nov 2026–Jan 2027",
+          "normal_in": 1.41,
+          "expected_in": 1.36,
+          "pct_of_normal": 96,
           "lean": "Slight dry lean",
           "confidence": "Low to moderate"
         },
         {
           "horizon": "6 months",
           "months": 6,
-          "window": "Dec 2026–May 2027",
-          "normal_in": 4.99,
-          "expected_in": 4.83,
-          "pct_of_normal": 97,
+          "window": "Nov 2026–Apr 2027",
+          "normal_in": 3.33,
+          "expected_in": 3.28,
+          "pct_of_normal": 98,
           "lean": "Slight dry lean",
           "confidence": "Low"
         },
         {
           "horizon": "12 months",
           "months": 12,
-          "window": "Dec 2026–Nov 2027",
+          "window": "Nov 2026–Oct 2027",
           "normal_in": 14.77,
-          "expected_in": 14.48,
-          "pct_of_normal": 98,
-          "lean": "Slight dry lean",
+          "expected_in": 14.57,
+          "pct_of_normal": 99,
+          "lean": "No clear signal",
           "confidence": "Very low"
         }
       ],
-      "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_seasonal": "Oct 15, 2026",
+      "issued_monthly": "Oct 31, 2026",
       "odds_1_month": {
-        "drier": 45,
-        "near": 33,
-        "wetter": 22
+        "drier": 30,
+        "near": 34,
+        "wetter": 36
       },
       "odds_3_month": {
         "drier": 36,
@@ -3178,7 +3178,7 @@
         "near": 34,
         "wetter": 30
       },
-      "temperature_note": "December 2026 leans warmer than normal (55% chance of a warmer-than-normal month); Dec 2026–Feb 2027 leans warmer than normal (45% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
+      "temperature_note": "November 2026 leans warmer than normal (65% chance of a warmer-than-normal month); Nov 2026–Jan 2027 leans warmer than normal (49% chance of a warmer-than-normal three months). Warmer weather pulls more moisture out of soil and snowpack."
     },
     "silver_bow": {
       "county": "silver_bow",
@@ -3397,9 +3397,9 @@
           "months": 1,
           "window": "December 2026",
           "normal_in": 0.95,
-          "expected_in": 0.95,
-          "pct_of_normal": 99,
-          "lean": "No clear signal",
+          "expected_in": 0.87,
+          "pct_of_normal": 92,
+          "lean": "Leans dry",
           "confidence": "Moderate"
         },
         {
@@ -3434,11 +3434,11 @@
         }
       ],
       "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_monthly": "Nov 19, 2026",
       "odds_1_month": {
-        "drier": 34,
-        "near": 33,
-        "wetter": 33
+        "drier": 41,
+        "near": 34,
+        "wetter": 25
       },
       "odds_3_month": {
         "drier": 55,
@@ -3535,8 +3535,8 @@
           "months": 1,
           "window": "December 2026",
           "normal_in": 0.54,
-          "expected_in": 0.47,
-          "pct_of_normal": 87,
+          "expected_in": 0.46,
+          "pct_of_normal": 85,
           "lean": "Leans dry",
           "confidence": "Moderate"
         },
@@ -3572,11 +3572,11 @@
         }
       ],
       "issued_seasonal": "Nov 19, 2026",
-      "issued_monthly": "Nov 30, 2026",
+      "issued_monthly": "Nov 19, 2026",
       "odds_1_month": {
-        "drier": 43,
-        "near": 34,
-        "wetter": 23
+        "drier": 45,
+        "near": 33,
+        "wetter": 22
       },
       "odds_3_month": {
         "drier": 36,
