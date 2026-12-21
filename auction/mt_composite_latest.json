@@ -260,7 +260,13 @@
     }
   },
   "entry_count": 211,
-  "parsed_at": "2026-12-18T17:18:45.085775Z",
+  "usda_check": {
+    "status": "differs",
+    "head_mismatches": 1,
+    "max_abs_price_diff": 0.31,
+    "usda_report_date": "2026-12-21"
+  },
+  "parsed_at": "2026-12-21T20:43:52.997211Z",
   "entries": [
     {
       "type": "STEERS",
