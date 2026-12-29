@@ -11,9 +11,9 @@
       "diff": 0
     },
     "replacement": {
-      "composite": 467,
+      "composite": 4057,
       "usda": 4057,
-      "diff": -3590
+      "diff": 0
     }
   },
   "bands": [
@@ -280,14 +280,15 @@
     }
   ],
   "max_abs_price_diff": 0.31,
-  "head_mismatches": 1,
-  "status": "differs",
+  "head_mismatches": 0,
+  "status": "category heads match; band prices differ",
   "period_start": "12/13/2026",
   "period_end": "12/19/2026",
   "usda_report_date": "2026-12-21",
   "components": [
     "bls_mon",
     "miles_city",
-    "bls"
+    "bls",
+    "pays_repl"
   ]
 }

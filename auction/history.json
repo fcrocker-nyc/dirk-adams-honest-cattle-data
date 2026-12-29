@@ -27793,27 +27793,61 @@
     "entry_count": 9
   },
   {
+    "source_key": "pays_repl",
+    "auction": "Public Auction Yards Replacement Cattle Special",
+    "report_id": "AMS_2257",
+    "sale_day": "Seasonal",
+    "channel": "auction",
+    "sale_date": "2026-12-18",
+    "total_receipts": 3590,
+    "breakdown": {
+      "replacement": {
+        "head": 3590,
+        "pct": 100.0
+      }
+    },
+    "narrative": "Special Note: ***This is the final sale of 2026*** Today, Public Auction Yards hosted the Annual Northland bred cow and heifer sale. Historically this sale is held at Billings Livestock Commission, however again this year Public auction yards hosted this consignment only sale. Over 3,500 head of cows and heifers were pregnancy checked for the sale. Demand was mostly moderate to good on a moderate offering of bred cows. A moderate size crowd was in the stands and active internet bidding was seen throughout the day. A large array of quality was seen for this sale as many consigners were seen. Consignments were mostly small to moderate. Many consignments of 20 head or less were seen this sale and many of these were sold in very small groups after being sorted for age. Demand for smaller consignments was lighter leading to wider price spreads. Quality was mixed from plain to attractive. Many April and later calving cows were seen this sale. Market activity was moderate to active throughout the day. Supply included: 100% Replacement Cattle (68% Bred Cows, 32% Bred Heifers). REPLACEMENT CATTLE BRED COWS - Medium and Large 1 (Per Unit / Actual Wt) Age Stage Head Wt Range Avg Wt Price Range Avg Price 2-4 T1 61 1053-1433 1174 2900.00-3450.00 3298.05 2-4 T2 182 1141-1441 1230 3900.00-4325.00 4182.69 2-4 T2 38 1366-1705 1437 3600.00-3800.00 3670.02 Fleshy 2-4 T2 37 1071-1215 1121 3350.00-3700.00 3500.89 Thin Fleshed 2-4 T2-3 178 1091-1584 1349 3450.00-4400.00 4152.14 2-4 T3 18 1152 1152 3950.00 3950.00 5-8 T1 29 1279-1331 1290 2100.00-2500.00 2414.83 5-8 T2 84 1267-1399 1309 3000.00-4000.00 3692.28 5-8 T2-3 25 1273-1584 1453 3000.00-3650.00 3435.71 5-8 T3 6 1595 1595 3450.00 3450.00 >5 T1 14 1309-1493 1391 2100.00-2400.00 2268.46 >5 T2 105 1224-1465 1343 2500.00-3400.00 2933.50 >5 T2-3 148 1175-1559 1300 2525.00-3100.00 2751.45 >5 T3 14 1656-1736 1709 2850.00-3350.00 3109.94 >8 T1 50 1210-1445 1312 2000.00-2150.00 2072.92 Broken Mouth >8 T2 200 1130-1459 1359 2300.00-2800.00 2496.95 Broken Mouth >8 T2 15 1126 1126 2000.00 2000.00 Thin Fleshed >8 T2-3 357 1207-1615 1376 2300.00-2875.00 2642.88 Broken Mouth >8 T2-3 8 1133 1133 2050.00 2050.00 Thin Fleshed >8 T3 51 1379-1563 1426 2800.00-2900.00 2849.93 Broken Mouth",
+    "summary": {
+      "steers": {},
+      "heifers": {},
+      "bred": {
+        "cow": {
+          "top_per_head": 4400.0,
+          "wtd_avg_per_head": 3080.56,
+          "head": 1735
+        },
+        "heifer": {
+          "top_per_head": 4000.0,
+          "wtd_avg_per_head": 3795.36,
+          "head": 798
+        }
+      }
+    },
+    "parsed_at": "2026-12-29T19:33:16.638787Z",
+    "entry_count": 37
+  },
+  {
     "source_key": "mt_composite",
     "auction": "Montana statewide composite (USDA per-barn reports)",
-    "report_id": "AMS_1775+AMS_1773+AMS_1777",
+    "report_id": "AMS_1775+AMS_1773+AMS_1777+AMS_2257",
     "sale_day": "Saturday",
     "channel": "auction",
     "period_start": "12/13/2026",
     "period_end": "12/19/2026",
     "sale_date": "2026-12-19",
-    "total_receipts": 3887,
+    "total_receipts": 7477,
     "breakdown": {
       "feeder": {
         "head": 2122,
-        "pct": 54.6
+        "pct": 28.4
       },
       "slaughter": {
         "head": 1298,
-        "pct": 33.4
+        "pct": 17.4
       },
       "replacement": {
-        "head": 467,
-        "pct": 12.0
+        "head": 4057,
+        "pct": 54.3
       }
     },
     "components": [
@@ -27837,6 +27871,13 @@
         "auction": "Billings Livestock Commission",
         "sale_date": "2026-12-17",
         "total_receipts": 1910
+      },
+      {
+        "key": "pays_repl",
+        "report_id": "AMS_2257",
+        "auction": "Public Auction Yards Replacement Cattle Special",
+        "sale_date": "2026-12-18",
+        "total_receipts": 3590
       }
     ],
     "note": "Built from the USDA per-barn reports for this week, which AMS_1778 sums. Preliminary until AMS_1778 posts the Monday after the week; see usda_check.",
@@ -28051,16 +28092,28 @@
           "price_high": 595.0,
           "thin": true
         }
+      },
+      "bred": {
+        "cow": {
+          "top_per_head": 4400.0,
+          "wtd_avg_per_head": 3080.56,
+          "head": 1735
+        },
+        "heifer": {
+          "top_per_head": 4000.0,
+          "wtd_avg_per_head": 3795.36,
+          "head": 798
+        }
       }
     },
-    "entry_count": 211,
+    "entry_count": 248,
     "usda_check": {
-      "status": "differs",
-      "head_mismatches": 1,
+      "status": "category heads match; band prices differ",
+      "head_mismatches": 0,
       "max_abs_price_diff": 0.31,
       "usda_report_date": "2026-12-21"
     },
-    "parsed_at": "2026-12-21T20:43:52.997211Z"
+    "parsed_at": "2026-12-29T19:33:19.045327Z"
   },
   {
     "source_key": "mt_weekly",
