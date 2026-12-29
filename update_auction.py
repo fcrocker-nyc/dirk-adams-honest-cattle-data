@@ -71,6 +71,9 @@ REPORTS = {
     "pays": {"id": "AMS_1776", "name": "Public Auction Yards", "day": "Friday", "channel": "auction"},
     "bls":  {"id": "AMS_1777", "name": "Billings Livestock Commission", "day": "Thursday", "channel": "auction"},
     "bls_mon": {"id": "AMS_1775", "name": "Billings Livestock Commission (Monday)", "day": "Monday", "channel": "auction"},
+    # Seasonal bred-female specials (e.g. the Annual Northland sale). AMS_1778 sums
+    # this report too; leaving it out understated Dec 13-19 2026 by 3,590 head.
+    "pays_repl": {"id": "AMS_2257", "name": "Public Auction Yards Replacement Cattle Special", "day": "Seasonal", "channel": "auction"},
     "mt_weekly": {"id": "AMS_1778", "name": "Montana Weekly Summary", "day": "Monday", "channel": "auction"},
 }
 
@@ -454,6 +457,9 @@ def _parse_price_tables(text: str) -> list[dict]:
         row_pattern = re.compile(
             r"^[ \t]*"
             r"(?:(Current|[A-Z][a-z]{2}(?:-[A-Z][a-z]{2})?)\s+)?"  # opt Delivery
+            # opt Age + Stage (AMS_2257 replacement rows: "2-4 T1", ">8 T2-3").
+            # Gated on the T<digit> stage token so a barn row cannot match it.
+            r"(?:(\d+-\d+|[<>]\d+)\s+(T\d(?:-\d)?)\s+)?"
             r"(\d{1,4})\s+"                                          # Head
             r"([\d,]+(?:\s*-\s*[\d,]+)?)\s+"                         # Wt Range
             r"([\d,]+)\s+"                                           # Avg Wt
@@ -464,26 +470,29 @@ def _parse_price_tables(text: str) -> list[dict]:
         )
 
         for m in row_pattern.finditer(table_text):
-            wt_parts = m.group(3).replace(",", "").replace(" ", "").split("-")
-            price_parts = m.group(5).replace(",", "").replace(" ", "").split("-")
+            wt_parts = m.group(5).replace(",", "").replace(" ", "").split("-")
+            price_parts = m.group(7).replace(",", "").replace(" ", "").split("-")
 
             entry = {
                 "type": animal_type,
                 "grade": grade,
                 "section": usda_section,
                 "pricing": pricing.lower(),
-                "head": int(m.group(2)),
+                "head": int(m.group(4)),
                 "wt_low": int(wt_parts[0]),
                 "wt_high": int(wt_parts[-1]),
-                "avg_wt": int(m.group(4).replace(",", "")),
+                "avg_wt": int(m.group(6).replace(",", "")),
                 "price_low": float(price_parts[0]),
                 "price_high": float(price_parts[-1]),
-                "avg_price": float(m.group(6).replace(",", "")),
+                "avg_price": float(m.group(8).replace(",", "")),
             }
             if m.group(1):
                 entry["delivery"] = m.group(1).strip()
-            if m.group(7):
-                entry["note"] = m.group(7).strip()
+            if m.group(2):
+                entry["age"] = m.group(2)
+                entry["stage"] = m.group(3)
+            if m.group(9):
+                entry["note"] = m.group(9).strip()
             entries.append(entry)
 
     return entries
@@ -570,7 +579,7 @@ def _build_summary(entries: list[dict]) -> dict:
             else:
                 kind = "feeder" if "Medium and Large" in grade else "slaughter"
             bulls_by_kind[kind].append(e)
-        elif pricing == "head" and typ in ("BRED COWS", "BRED HEIFERS"):
+        elif pricing in ("head", "unit") and typ in ("BRED COWS", "BRED HEIFERS"):
             bred_rows["cow" if typ == "BRED COWS" else "heifer"].append(e)
 
     # Feeders: each 50-lb band, plus the combined bands the page publishes.
@@ -801,7 +810,9 @@ def main() -> int:
 # 173); single-barn weeks reproduce that barn's summary line for line. In
 # multi-barn weeks USDA merges like lots across barns, so 50-lb feeder band
 # figures can differ slightly from the composite; the check file records it.
-COMPOSITE_KEYS = ("miles_city", "pays_wed", "pays", "bls", "bls_mon")
+# pays_repl (AMS_2257) added 2026-12-29: AMS_1778 includes the seasonal PAYS
+# replacement specials, and without it the composite ran short by the whole sale.
+COMPOSITE_KEYS = ("miles_city", "pays_wed", "pays", "bls", "bls_mon", "pays_repl")
 
 
 def _week_bounds(iso: str) -> tuple[dt.date, dt.date]:
@@ -861,7 +872,9 @@ def build_mt_composite(auction_dir: Path, verbose: bool = False) -> None:
     comps = []
     for key in COMPOSITE_KEYS:
         rep = _load_json(auction_dir / f"{key}_latest.json")
-        if rep and rep.get("sale_date") and rep.get("entries"):
+        # A report with a category breakdown but no parsed price rows still
+        # contributes head; dropping it understates the week silently.
+        if rep and rep.get("sale_date") and (rep.get("entries") or rep.get("breakdown")):
             comps.append(rep)
     if not comps:
         return
